@@ -1,0 +1,3784 @@
+[
+  {
+    "name": "Abomasnow",
+    "slug": "abomasnow",
+    "types": [
+      "Grass",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "attack": 92,
+      "defense": 75,
+      "spAttack": 92,
+      "spDefense": 85,
+      "speed": 60
+    },
+    "megaForms": [
+      {
+        "name": "Abomasnow-Mega",
+        "slug": "abomasnowmega",
+        "baseStats": {
+          "hp": 90,
+          "attack": 132,
+          "defense": 105,
+          "spAttack": 132,
+          "spDefense": 105,
+          "speed": 30
+        }
+      }
+    ]
+  },
+  {
+    "name": "Absol",
+    "slug": "absol",
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 60,
+      "spAttack": 75,
+      "spDefense": 60,
+      "speed": 75
+    },
+    "megaForms": [
+      {
+        "name": "Absol-Mega",
+        "slug": "absolmega",
+        "baseStats": {
+          "hp": 65,
+          "attack": 150,
+          "defense": 60,
+          "spAttack": 115,
+          "spDefense": 60,
+          "speed": 115
+        }
+      },
+      {
+        "name": "Absol-Mega-Z",
+        "slug": "absolmegaz",
+        "baseStats": {
+          "hp": 65,
+          "attack": 154,
+          "defense": 60,
+          "spAttack": 75,
+          "spDefense": 60,
+          "speed": 151
+        }
+      }
+    ]
+  },
+  {
+    "name": "Aegislash",
+    "slug": "aegislash",
+    "types": [
+      "Steel",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 140,
+      "spAttack": 50,
+      "spDefense": 140,
+      "speed": 60
+    }
+  },
+  {
+    "name": "Aerodactyl",
+    "slug": "aerodactyl",
+    "types": [
+      "Rock",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "spAttack": 60,
+      "spDefense": 75,
+      "speed": 130
+    },
+    "megaForms": [
+      {
+        "name": "Aerodactyl-Mega",
+        "slug": "aerodactylmega",
+        "baseStats": {
+          "hp": 80,
+          "attack": 135,
+          "defense": 85,
+          "spAttack": 70,
+          "spDefense": 95,
+          "speed": 150
+        }
+      }
+    ]
+  },
+  {
+    "name": "Aggron",
+    "slug": "aggron",
+    "types": [
+      "Steel",
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 180,
+      "spAttack": 60,
+      "spDefense": 60,
+      "speed": 50
+    },
+    "megaForms": [
+      {
+        "name": "Aggron-Mega",
+        "slug": "aggronmega",
+        "baseStats": {
+          "hp": 70,
+          "attack": 140,
+          "defense": 230,
+          "spAttack": 60,
+          "spDefense": 80,
+          "speed": 50
+        }
+      }
+    ]
+  },
+  {
+    "name": "Alakazam",
+    "slug": "alakazam",
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "attack": 50,
+      "defense": 45,
+      "spAttack": 135,
+      "spDefense": 95,
+      "speed": 120
+    },
+    "megaForms": [
+      {
+        "name": "Alakazam-Mega",
+        "slug": "alakazammega",
+        "baseStats": {
+          "hp": 55,
+          "attack": 50,
+          "defense": 65,
+          "spAttack": 175,
+          "spDefense": 105,
+          "speed": 150
+        }
+      }
+    ]
+  },
+  {
+    "name": "Alcremie",
+    "slug": "alcremie",
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 75,
+      "spAttack": 110,
+      "spDefense": 121,
+      "speed": 64
+    }
+  },
+  {
+    "name": "Altaria",
+    "slug": "altaria",
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 70,
+      "defense": 90,
+      "spAttack": 70,
+      "spDefense": 105,
+      "speed": 80
+    },
+    "megaForms": [
+      {
+        "name": "Altaria-Mega",
+        "slug": "altariamega",
+        "baseStats": {
+          "hp": 75,
+          "attack": 110,
+          "defense": 110,
+          "spAttack": 110,
+          "spDefense": 105,
+          "speed": 80
+        }
+      }
+    ]
+  },
+  {
+    "name": "Ampharos",
+    "slug": "ampharos",
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "attack": 75,
+      "defense": 85,
+      "spAttack": 115,
+      "spDefense": 90,
+      "speed": 55
+    },
+    "megaForms": [
+      {
+        "name": "Ampharos-Mega",
+        "slug": "ampharosmega",
+        "baseStats": {
+          "hp": 90,
+          "attack": 95,
+          "defense": 105,
+          "spAttack": 165,
+          "spDefense": 110,
+          "speed": 45
+        }
+      }
+    ]
+  },
+  {
+    "name": "Appletun",
+    "slug": "appletun",
+    "types": [
+      "Grass",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "attack": 85,
+      "defense": 80,
+      "spAttack": 100,
+      "spDefense": 80,
+      "speed": 30
+    }
+  },
+  {
+    "name": "Araquanid",
+    "slug": "araquanid",
+    "types": [
+      "Water",
+      "Bug"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "attack": 70,
+      "defense": 92,
+      "spAttack": 50,
+      "spDefense": 132,
+      "speed": 42
+    }
+  },
+  {
+    "name": "Arbok",
+    "slug": "arbok",
+    "types": [
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 95,
+      "defense": 69,
+      "spAttack": 65,
+      "spDefense": 79,
+      "speed": 80
+    }
+  },
+  {
+    "name": "Arcanine",
+    "slug": "arcanine",
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "attack": 110,
+      "defense": 80,
+      "spAttack": 100,
+      "spDefense": 80,
+      "speed": 95
+    }
+  },
+  {
+    "name": "Archaludon",
+    "slug": "archaludon",
+    "types": [
+      "Steel",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "attack": 105,
+      "defense": 130,
+      "spAttack": 125,
+      "spDefense": 65,
+      "speed": 85
+    }
+  },
+  {
+    "name": "Ariados",
+    "slug": "ariados",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 70,
+      "spAttack": 60,
+      "spDefense": 70,
+      "speed": 40
+    }
+  },
+  {
+    "name": "Armarouge",
+    "slug": "armarouge",
+    "types": [
+      "Fire",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 60,
+      "defense": 100,
+      "spAttack": 125,
+      "spDefense": 80,
+      "speed": 75
+    }
+  },
+  {
+    "name": "Aromatisse",
+    "slug": "aromatisse",
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 101,
+      "attack": 72,
+      "defense": 72,
+      "spAttack": 99,
+      "spDefense": 89,
+      "speed": 29
+    }
+  },
+  {
+    "name": "Audino",
+    "slug": "audino",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 103,
+      "attack": 60,
+      "defense": 86,
+      "spAttack": 60,
+      "spDefense": 86,
+      "speed": 50
+    },
+    "megaForms": [
+      {
+        "name": "Audino-Mega",
+        "slug": "audinomega",
+        "baseStats": {
+          "hp": 103,
+          "attack": 60,
+          "defense": 126,
+          "spAttack": 80,
+          "spDefense": 126,
+          "speed": 50
+        }
+      }
+    ]
+  },
+  {
+    "name": "Aurorus",
+    "slug": "aurorus",
+    "types": [
+      "Rock",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 123,
+      "attack": 77,
+      "defense": 72,
+      "spAttack": 99,
+      "spDefense": 92,
+      "speed": 58
+    }
+  },
+  {
+    "name": "Avalugg",
+    "slug": "avalugg",
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 117,
+      "defense": 184,
+      "spAttack": 44,
+      "spDefense": 46,
+      "speed": 28
+    }
+  },
+  {
+    "name": "Azumarill",
+    "slug": "azumarill",
+    "types": [
+      "Water",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "attack": 50,
+      "defense": 80,
+      "spAttack": 60,
+      "spDefense": 80,
+      "speed": 50
+    }
+  },
+  {
+    "name": "Banette",
+    "slug": "banette",
+    "types": [
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 64,
+      "attack": 115,
+      "defense": 65,
+      "spAttack": 83,
+      "spDefense": 63,
+      "speed": 65
+    },
+    "megaForms": [
+      {
+        "name": "Banette-Mega",
+        "slug": "banettemega",
+        "baseStats": {
+          "hp": 64,
+          "attack": 165,
+          "defense": 75,
+          "spAttack": 93,
+          "spDefense": 83,
+          "speed": 75
+        }
+      }
+    ]
+  },
+  {
+    "name": "Basculegion",
+    "slug": "basculegion",
+    "types": [
+      "Water",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 120,
+      "attack": 112,
+      "defense": 65,
+      "spAttack": 80,
+      "spDefense": 75,
+      "speed": 78
+    }
+  },
+  {
+    "name": "Bastiodon",
+    "slug": "bastiodon",
+    "types": [
+      "Rock",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 52,
+      "defense": 168,
+      "spAttack": 47,
+      "spDefense": 138,
+      "speed": 30
+    }
+  },
+  {
+    "name": "Beartic",
+    "slug": "beartic",
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 130,
+      "defense": 80,
+      "spAttack": 70,
+      "spDefense": 80,
+      "speed": 50
+    }
+  },
+  {
+    "name": "Beedrill",
+    "slug": "beedrill",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 40,
+      "spAttack": 45,
+      "spDefense": 80,
+      "speed": 75
+    },
+    "megaForms": [
+      {
+        "name": "Beedrill-Mega",
+        "slug": "beedrillmega",
+        "baseStats": {
+          "hp": 65,
+          "attack": 150,
+          "defense": 40,
+          "spAttack": 15,
+          "spDefense": 80,
+          "speed": 145
+        }
+      }
+    ]
+  },
+  {
+    "name": "Bellibolt",
+    "slug": "bellibolt",
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 109,
+      "attack": 64,
+      "defense": 91,
+      "spAttack": 103,
+      "spDefense": 83,
+      "speed": 45
+    }
+  },
+  {
+    "name": "Blastoise",
+    "slug": "blastoise",
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 79,
+      "attack": 83,
+      "defense": 100,
+      "spAttack": 85,
+      "spDefense": 105,
+      "speed": 78
+    },
+    "megaForms": [
+      {
+        "name": "Blastoise-Mega",
+        "slug": "blastoisemega",
+        "baseStats": {
+          "hp": 79,
+          "attack": 103,
+          "defense": 120,
+          "spAttack": 135,
+          "spDefense": 115,
+          "speed": 78
+        }
+      }
+    ]
+  },
+  {
+    "name": "Camerupt",
+    "slug": "camerupt",
+    "types": [
+      "Fire",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 70,
+      "spAttack": 105,
+      "spDefense": 75,
+      "speed": 40
+    },
+    "megaForms": [
+      {
+        "name": "Camerupt-Mega",
+        "slug": "cameruptmega",
+        "baseStats": {
+          "hp": 70,
+          "attack": 120,
+          "defense": 100,
+          "spAttack": 145,
+          "spDefense": 105,
+          "speed": 20
+        }
+      }
+    ]
+  },
+  {
+    "name": "Castform",
+    "slug": "castform",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 70,
+      "spAttack": 70,
+      "spDefense": 70,
+      "speed": 70
+    }
+  },
+  {
+    "name": "Ceruledge",
+    "slug": "ceruledge",
+    "types": [
+      "Fire",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 125,
+      "defense": 80,
+      "spAttack": 60,
+      "spDefense": 100,
+      "speed": 85
+    }
+  },
+  {
+    "name": "Chandelure",
+    "slug": "chandelure",
+    "types": [
+      "Ghost",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 55,
+      "defense": 90,
+      "spAttack": 145,
+      "spDefense": 90,
+      "speed": 80
+    },
+    "megaForms": [
+      {
+        "name": "Chandelure-Mega",
+        "slug": "chandeluremega",
+        "baseStats": {
+          "hp": 60,
+          "attack": 75,
+          "defense": 110,
+          "spAttack": 175,
+          "spDefense": 110,
+          "speed": 90
+        }
+      }
+    ]
+  },
+  {
+    "name": "Charizard",
+    "slug": "charizard",
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "attack": 84,
+      "defense": 78,
+      "spAttack": 109,
+      "spDefense": 85,
+      "speed": 100
+    },
+    "megaForms": [
+      {
+        "name": "Charizard-Mega-X",
+        "slug": "charizardmegax",
+        "baseStats": {
+          "hp": 78,
+          "attack": 130,
+          "defense": 111,
+          "spAttack": 130,
+          "spDefense": 85,
+          "speed": 100
+        }
+      },
+      {
+        "name": "Charizard-Mega-Y",
+        "slug": "charizardmegay",
+        "baseStats": {
+          "hp": 78,
+          "attack": 104,
+          "defense": 78,
+          "spAttack": 159,
+          "spDefense": 115,
+          "speed": 100
+        }
+      }
+    ]
+  },
+  {
+    "name": "Chesnaught",
+    "slug": "chesnaught",
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 88,
+      "attack": 107,
+      "defense": 122,
+      "spAttack": 74,
+      "spDefense": 75,
+      "speed": 64
+    },
+    "megaForms": [
+      {
+        "name": "Chesnaught-Mega",
+        "slug": "chesnaughtmega",
+        "baseStats": {
+          "hp": 88,
+          "attack": 137,
+          "defense": 172,
+          "spAttack": 74,
+          "spDefense": 115,
+          "speed": 44
+        }
+      }
+    ]
+  },
+  {
+    "name": "Chimecho",
+    "slug": "chimecho",
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 50,
+      "defense": 80,
+      "spAttack": 95,
+      "spDefense": 90,
+      "speed": 65
+    },
+    "megaForms": [
+      {
+        "name": "Chimecho-Mega",
+        "slug": "chimechomega",
+        "baseStats": {
+          "hp": 75,
+          "attack": 50,
+          "defense": 110,
+          "spAttack": 135,
+          "spDefense": 120,
+          "speed": 65
+        }
+      }
+    ]
+  },
+  {
+    "name": "Clawitzer",
+    "slug": "clawitzer",
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 71,
+      "attack": 73,
+      "defense": 88,
+      "spAttack": 120,
+      "spDefense": 89,
+      "speed": 59
+    }
+  },
+  {
+    "name": "Clefable",
+    "slug": "clefable",
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 70,
+      "defense": 73,
+      "spAttack": 95,
+      "spDefense": 90,
+      "speed": 60
+    },
+    "megaForms": [
+      {
+        "name": "Clefable-Mega",
+        "slug": "clefablemega",
+        "baseStats": {
+          "hp": 95,
+          "attack": 80,
+          "defense": 93,
+          "spAttack": 135,
+          "spDefense": 110,
+          "speed": 70
+        }
+      }
+    ]
+  },
+  {
+    "name": "Cofagrigus",
+    "slug": "cofagrigus",
+    "types": [
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 58,
+      "attack": 50,
+      "defense": 145,
+      "spAttack": 95,
+      "spDefense": 105,
+      "speed": 30
+    }
+  },
+  {
+    "name": "Conkeldurr",
+    "slug": "conkeldurr",
+    "types": [
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 105,
+      "attack": 140,
+      "defense": 95,
+      "spAttack": 55,
+      "spDefense": 65,
+      "speed": 45
+    }
+  },
+  {
+    "name": "Corviknight",
+    "slug": "corviknight",
+    "types": [
+      "Flying",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 98,
+      "attack": 87,
+      "defense": 105,
+      "spAttack": 53,
+      "spDefense": 85,
+      "speed": 67
+    }
+  },
+  {
+    "name": "Crabominable",
+    "slug": "crabominable",
+    "types": [
+      "Fighting",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 97,
+      "attack": 132,
+      "defense": 77,
+      "spAttack": 62,
+      "spDefense": 67,
+      "speed": 43
+    },
+    "megaForms": [
+      {
+        "name": "Crabominable-Mega",
+        "slug": "crabominablemega",
+        "baseStats": {
+          "hp": 97,
+          "attack": 157,
+          "defense": 122,
+          "spAttack": 62,
+          "spDefense": 107,
+          "speed": 33
+        }
+      }
+    ]
+  },
+  {
+    "name": "Decidueye",
+    "slug": "decidueye",
+    "types": [
+      "Grass",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "attack": 107,
+      "defense": 75,
+      "spAttack": 100,
+      "spDefense": 100,
+      "speed": 70
+    }
+  },
+  {
+    "name": "Dedenne",
+    "slug": "dedenne",
+    "types": [
+      "Electric",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 67,
+      "attack": 58,
+      "defense": 57,
+      "spAttack": 81,
+      "spDefense": 67,
+      "speed": 101
+    }
+  },
+  {
+    "name": "Delphox",
+    "slug": "delphox",
+    "types": [
+      "Fire",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 69,
+      "defense": 72,
+      "spAttack": 114,
+      "spDefense": 100,
+      "speed": 104
+    },
+    "megaForms": [
+      {
+        "name": "Delphox-Mega",
+        "slug": "delphoxmega",
+        "baseStats": {
+          "hp": 75,
+          "attack": 69,
+          "defense": 72,
+          "spAttack": 159,
+          "spDefense": 125,
+          "speed": 134
+        }
+      }
+    ]
+  },
+  {
+    "name": "Diggersby",
+    "slug": "diggersby",
+    "types": [
+      "Normal",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 56,
+      "defense": 77,
+      "spAttack": 50,
+      "spDefense": 77,
+      "speed": 78
+    }
+  },
+  {
+    "name": "Ditto",
+    "slug": "ditto",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 48,
+      "attack": 48,
+      "defense": 48,
+      "spAttack": 48,
+      "spDefense": 48,
+      "speed": 48
+    }
+  },
+  {
+    "name": "Dragapult",
+    "slug": "dragapult",
+    "types": [
+      "Dragon",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 88,
+      "attack": 120,
+      "defense": 75,
+      "spAttack": 100,
+      "spDefense": 75,
+      "speed": 142
+    }
+  },
+  {
+    "name": "Dragonite",
+    "slug": "dragonite",
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "attack": 134,
+      "defense": 95,
+      "spAttack": 100,
+      "spDefense": 100,
+      "speed": 80
+    },
+    "megaForms": [
+      {
+        "name": "Dragonite-Mega",
+        "slug": "dragonitemega",
+        "baseStats": {
+          "hp": 91,
+          "attack": 124,
+          "defense": 115,
+          "spAttack": 145,
+          "spDefense": 125,
+          "speed": 100
+        }
+      }
+    ]
+  },
+  {
+    "name": "Drampa",
+    "slug": "drampa",
+    "types": [
+      "Normal",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "attack": 60,
+      "defense": 85,
+      "spAttack": 135,
+      "spDefense": 91,
+      "speed": 36
+    },
+    "megaForms": [
+      {
+        "name": "Drampa-Mega",
+        "slug": "drampamega",
+        "baseStats": {
+          "hp": 78,
+          "attack": 85,
+          "defense": 110,
+          "spAttack": 160,
+          "spDefense": 116,
+          "speed": 36
+        }
+      }
+    ]
+  },
+  {
+    "name": "Emboar",
+    "slug": "emboar",
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "attack": 123,
+      "defense": 65,
+      "spAttack": 100,
+      "spDefense": 65,
+      "speed": 65
+    },
+    "megaForms": [
+      {
+        "name": "Emboar-Mega",
+        "slug": "emboarmega",
+        "baseStats": {
+          "hp": 110,
+          "attack": 148,
+          "defense": 75,
+          "spAttack": 110,
+          "spDefense": 110,
+          "speed": 75
+        }
+      }
+    ]
+  },
+  {
+    "name": "Emolga",
+    "slug": "emolga",
+    "types": [
+      "Electric",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "attack": 75,
+      "defense": 60,
+      "spAttack": 75,
+      "spDefense": 60,
+      "speed": 103
+    }
+  },
+  {
+    "name": "Empoleon",
+    "slug": "empoleon",
+    "types": [
+      "Water",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 84,
+      "attack": 86,
+      "defense": 88,
+      "spAttack": 111,
+      "spDefense": 101,
+      "speed": 60
+    }
+  },
+  {
+    "name": "Espathra",
+    "slug": "espathra",
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 60,
+      "defense": 60,
+      "spAttack": 101,
+      "spDefense": 60,
+      "speed": 105
+    }
+  },
+  {
+    "name": "Espeon",
+    "slug": "espeon",
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 60,
+      "spAttack": 130,
+      "spDefense": 95,
+      "speed": 110
+    }
+  },
+  {
+    "name": "Excadrill",
+    "slug": "excadrill",
+    "types": [
+      "Ground",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "attack": 135,
+      "defense": 60,
+      "spAttack": 50,
+      "spDefense": 65,
+      "speed": 88
+    },
+    "megaForms": [
+      {
+        "name": "Excadrill-Mega",
+        "slug": "excadrillmega",
+        "baseStats": {
+          "hp": 110,
+          "attack": 165,
+          "defense": 100,
+          "spAttack": 65,
+          "spDefense": 65,
+          "speed": 103
+        }
+      }
+    ]
+  },
+  {
+    "name": "Farigiraf",
+    "slug": "farigiraf",
+    "types": [
+      "Normal",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 120,
+      "attack": 90,
+      "defense": 70,
+      "spAttack": 110,
+      "spDefense": 70,
+      "speed": 60
+    }
+  },
+  {
+    "name": "Feraligatr",
+    "slug": "feraligatr",
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 105,
+      "defense": 100,
+      "spAttack": 79,
+      "spDefense": 83,
+      "speed": 78
+    },
+    "megaForms": [
+      {
+        "name": "Feraligatr-Mega",
+        "slug": "feraligatrmega",
+        "baseStats": {
+          "hp": 85,
+          "attack": 160,
+          "defense": 125,
+          "spAttack": 89,
+          "spDefense": 93,
+          "speed": 78
+        }
+      }
+    ]
+  },
+  {
+    "name": "Flapple",
+    "slug": "flapple",
+    "types": [
+      "Grass",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 80,
+      "spAttack": 95,
+      "spDefense": 60,
+      "speed": 70
+    }
+  },
+  {
+    "name": "Flareon",
+    "slug": "flareon",
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 60,
+      "spAttack": 95,
+      "spDefense": 110,
+      "speed": 65
+    }
+  },
+  {
+    "name": "Floette",
+    "slug": "floette",
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 54,
+      "attack": 45,
+      "defense": 47,
+      "spAttack": 75,
+      "spDefense": 98,
+      "speed": 52
+    },
+    "megaForms": [
+      {
+        "name": "Floette-Mega",
+        "slug": "floettemega",
+        "baseStats": {
+          "hp": 74,
+          "attack": 85,
+          "defense": 87,
+          "spAttack": 155,
+          "spDefense": 148,
+          "speed": 102
+        }
+      }
+    ]
+  },
+  {
+    "name": "Florges",
+    "slug": "florges",
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "attack": 65,
+      "defense": 68,
+      "spAttack": 112,
+      "spDefense": 154,
+      "speed": 75
+    }
+  },
+  {
+    "name": "Forretress",
+    "slug": "forretress",
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 90,
+      "defense": 140,
+      "spAttack": 60,
+      "spDefense": 60,
+      "speed": 40
+    }
+  },
+  {
+    "name": "Froslass",
+    "slug": "froslass",
+    "types": [
+      "Ice",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 70,
+      "spAttack": 80,
+      "spDefense": 70,
+      "speed": 110
+    },
+    "megaForms": [
+      {
+        "name": "Froslass-Mega",
+        "slug": "froslassmega",
+        "baseStats": {
+          "hp": 70,
+          "attack": 80,
+          "defense": 70,
+          "spAttack": 140,
+          "spDefense": 100,
+          "speed": 120
+        }
+      }
+    ]
+  },
+  {
+    "name": "Furfrou",
+    "slug": "furfrou",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 60,
+      "spAttack": 65,
+      "spDefense": 90,
+      "speed": 102
+    }
+  },
+  {
+    "name": "Gallade",
+    "slug": "gallade",
+    "types": [
+      "Psychic",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "attack": 125,
+      "defense": 65,
+      "spAttack": 65,
+      "spDefense": 115,
+      "speed": 80
+    },
+    "megaForms": [
+      {
+        "name": "Gallade-Mega",
+        "slug": "gallademega",
+        "baseStats": {
+          "hp": 68,
+          "attack": 165,
+          "defense": 95,
+          "spAttack": 65,
+          "spDefense": 115,
+          "speed": 110
+        }
+      }
+    ]
+  },
+  {
+    "name": "Garbodor",
+    "slug": "garbodor",
+    "types": [
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 95,
+      "defense": 82,
+      "spAttack": 60,
+      "spDefense": 82,
+      "speed": 75
+    }
+  },
+  {
+    "name": "Garchomp",
+    "slug": "garchomp",
+    "types": [
+      "Dragon",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 108,
+      "attack": 130,
+      "defense": 95,
+      "spAttack": 80,
+      "spDefense": 85,
+      "speed": 102
+    },
+    "megaForms": [
+      {
+        "name": "Garchomp-Mega",
+        "slug": "garchompmega",
+        "baseStats": {
+          "hp": 108,
+          "attack": 170,
+          "defense": 115,
+          "spAttack": 120,
+          "spDefense": 95,
+          "speed": 92
+        }
+      },
+      {
+        "name": "Garchomp-Mega-Z",
+        "slug": "garchompmegaz",
+        "baseStats": {
+          "hp": 108,
+          "attack": 130,
+          "defense": 85,
+          "spAttack": 141,
+          "spDefense": 85,
+          "speed": 151
+        }
+      }
+    ]
+  },
+  {
+    "name": "Gardevoir",
+    "slug": "gardevoir",
+    "types": [
+      "Psychic",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "attack": 65,
+      "defense": 65,
+      "spAttack": 125,
+      "spDefense": 115,
+      "speed": 80
+    },
+    "megaForms": [
+      {
+        "name": "Gardevoir-Mega",
+        "slug": "gardevoirmega",
+        "baseStats": {
+          "hp": 68,
+          "attack": 85,
+          "defense": 65,
+          "spAttack": 165,
+          "spDefense": 135,
+          "speed": 100
+        }
+      }
+    ]
+  },
+  {
+    "name": "Garganacl",
+    "slug": "garganacl",
+    "types": [
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 130,
+      "spAttack": 45,
+      "spDefense": 90,
+      "speed": 35
+    }
+  },
+  {
+    "name": "Gengar",
+    "slug": "gengar",
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 60,
+      "spAttack": 130,
+      "spDefense": 75,
+      "speed": 110
+    },
+    "megaForms": [
+      {
+        "name": "Gengar-Mega",
+        "slug": "gengarmega",
+        "baseStats": {
+          "hp": 60,
+          "attack": 65,
+          "defense": 80,
+          "spAttack": 170,
+          "spDefense": 95,
+          "speed": 130
+        }
+      }
+    ]
+  },
+  {
+    "name": "Glaceon",
+    "slug": "glaceon",
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 110,
+      "spAttack": 130,
+      "spDefense": 95,
+      "speed": 65
+    }
+  },
+  {
+    "name": "Glalie",
+    "slug": "glalie",
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 80,
+      "spAttack": 80,
+      "spDefense": 80,
+      "speed": 80
+    },
+    "megaForms": [
+      {
+        "name": "Glalie-Mega",
+        "slug": "glaliemega",
+        "baseStats": {
+          "hp": 80,
+          "attack": 120,
+          "defense": 80,
+          "spAttack": 120,
+          "spDefense": 80,
+          "speed": 100
+        }
+      }
+    ]
+  },
+  {
+    "name": "Glimmora",
+    "slug": "glimmora",
+    "types": [
+      "Rock",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 83,
+      "attack": 55,
+      "defense": 90,
+      "spAttack": 130,
+      "spDefense": 81,
+      "speed": 86
+    },
+    "megaForms": [
+      {
+        "name": "Glimmora-Mega",
+        "slug": "glimmoramega",
+        "baseStats": {
+          "hp": 83,
+          "attack": 90,
+          "defense": 105,
+          "spAttack": 150,
+          "spDefense": 96,
+          "speed": 101
+        }
+      }
+    ]
+  },
+  {
+    "name": "Gliscor",
+    "slug": "gliscor",
+    "types": [
+      "Ground",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 95,
+      "defense": 125,
+      "spAttack": 45,
+      "spDefense": 75,
+      "speed": 95
+    }
+  },
+  {
+    "name": "Golurk",
+    "slug": "golurk",
+    "types": [
+      "Ground",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 89,
+      "attack": 124,
+      "defense": 80,
+      "spAttack": 55,
+      "spDefense": 80,
+      "speed": 55
+    },
+    "megaForms": [
+      {
+        "name": "Golurk-Mega",
+        "slug": "golurkmega",
+        "baseStats": {
+          "hp": 89,
+          "attack": 159,
+          "defense": 105,
+          "spAttack": 70,
+          "spDefense": 105,
+          "speed": 55
+        }
+      }
+    ]
+  },
+  {
+    "name": "Goodra",
+    "slug": "goodra",
+    "types": [
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 70,
+      "spAttack": 110,
+      "spDefense": 150,
+      "speed": 80
+    }
+  },
+  {
+    "name": "Gourgeist",
+    "slug": "gourgeist",
+    "types": [
+      "Ghost",
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 122,
+      "spAttack": 58,
+      "spDefense": 75,
+      "speed": 84
+    }
+  },
+  {
+    "name": "Greninja",
+    "slug": "greninja",
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "attack": 95,
+      "defense": 67,
+      "spAttack": 103,
+      "spDefense": 71,
+      "speed": 122
+    },
+    "megaForms": [
+      {
+        "name": "Greninja-Mega",
+        "slug": "greninjamega",
+        "baseStats": {
+          "hp": 72,
+          "attack": 125,
+          "defense": 77,
+          "spAttack": 133,
+          "spDefense": 81,
+          "speed": 142
+        }
+      }
+    ]
+  },
+  {
+    "name": "Gyarados",
+    "slug": "gyarados",
+    "types": [
+      "Water",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 125,
+      "defense": 79,
+      "spAttack": 60,
+      "spDefense": 100,
+      "speed": 81
+    },
+    "megaForms": [
+      {
+        "name": "Gyarados-Mega",
+        "slug": "gyaradosmega",
+        "baseStats": {
+          "hp": 95,
+          "attack": 155,
+          "defense": 109,
+          "spAttack": 70,
+          "spDefense": 130,
+          "speed": 81
+        }
+      }
+    ]
+  },
+  {
+    "name": "Hatterene",
+    "slug": "hatterene",
+    "types": [
+      "Psychic",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 57,
+      "attack": 90,
+      "defense": 95,
+      "spAttack": 136,
+      "spDefense": 103,
+      "speed": 29
+    }
+  },
+  {
+    "name": "Hawlucha",
+    "slug": "hawlucha",
+    "types": [
+      "Fighting",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "attack": 92,
+      "defense": 75,
+      "spAttack": 74,
+      "spDefense": 63,
+      "speed": 118
+    },
+    "megaForms": [
+      {
+        "name": "Hawlucha-Mega",
+        "slug": "hawluchamega",
+        "baseStats": {
+          "hp": 78,
+          "attack": 137,
+          "defense": 100,
+          "spAttack": 74,
+          "spDefense": 93,
+          "speed": 118
+        }
+      }
+    ]
+  },
+  {
+    "name": "Heliolisk",
+    "slug": "heliolisk",
+    "types": [
+      "Electric",
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 62,
+      "attack": 55,
+      "defense": 52,
+      "spAttack": 109,
+      "spDefense": 94,
+      "speed": 109
+    }
+  },
+  {
+    "name": "Heracross",
+    "slug": "heracross",
+    "types": [
+      "Bug",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 125,
+      "defense": 75,
+      "spAttack": 40,
+      "spDefense": 95,
+      "speed": 85
+    },
+    "megaForms": [
+      {
+        "name": "Heracross-Mega",
+        "slug": "heracrossmega",
+        "baseStats": {
+          "hp": 80,
+          "attack": 185,
+          "defense": 115,
+          "spAttack": 40,
+          "spDefense": 105,
+          "speed": 75
+        }
+      }
+    ]
+  },
+  {
+    "name": "Hippowdon",
+    "slug": "hippowdon",
+    "types": [
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 108,
+      "attack": 112,
+      "defense": 118,
+      "spAttack": 68,
+      "spDefense": 72,
+      "speed": 47
+    }
+  },
+  {
+    "name": "Houndoom",
+    "slug": "houndoom",
+    "types": [
+      "Dark",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 90,
+      "defense": 50,
+      "spAttack": 110,
+      "spDefense": 80,
+      "speed": 95
+    },
+    "megaForms": [
+      {
+        "name": "Houndoom-Mega",
+        "slug": "houndoommega",
+        "baseStats": {
+          "hp": 75,
+          "attack": 90,
+          "defense": 90,
+          "spAttack": 140,
+          "spDefense": 90,
+          "speed": 115
+        }
+      }
+    ]
+  },
+  {
+    "name": "Hydrapple",
+    "slug": "hydrapple",
+    "types": [
+      "Grass",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 106,
+      "attack": 80,
+      "defense": 110,
+      "spAttack": 120,
+      "spDefense": 80,
+      "speed": 44
+    }
+  },
+  {
+    "name": "Hydreigon",
+    "slug": "hydreigon",
+    "types": [
+      "Dark",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 92,
+      "attack": 105,
+      "defense": 90,
+      "spAttack": 125,
+      "spDefense": 90,
+      "speed": 98
+    }
+  },
+  {
+    "name": "Incineroar",
+    "slug": "incineroar",
+    "types": [
+      "Fire",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 115,
+      "defense": 90,
+      "spAttack": 80,
+      "spDefense": 90,
+      "speed": 60
+    }
+  },
+  {
+    "name": "Infernape",
+    "slug": "infernape",
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 76,
+      "attack": 104,
+      "defense": 71,
+      "spAttack": 104,
+      "spDefense": 71,
+      "speed": 108
+    }
+  },
+  {
+    "name": "Jolteon",
+    "slug": "jolteon",
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 60,
+      "spAttack": 110,
+      "spDefense": 95,
+      "speed": 130
+    }
+  },
+  {
+    "name": "Kangaskhan",
+    "slug": "kangaskhan",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 105,
+      "attack": 95,
+      "defense": 80,
+      "spAttack": 40,
+      "spDefense": 80,
+      "speed": 90
+    },
+    "megaForms": [
+      {
+        "name": "Kangaskhan-Mega",
+        "slug": "kangaskhanmega",
+        "baseStats": {
+          "hp": 105,
+          "attack": 125,
+          "defense": 100,
+          "spAttack": 60,
+          "spDefense": 100,
+          "speed": 100
+        }
+      }
+    ]
+  },
+  {
+    "name": "Kingambit",
+    "slug": "kingambit",
+    "types": [
+      "Dark",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "attack": 135,
+      "defense": 120,
+      "spAttack": 60,
+      "spDefense": 85,
+      "speed": 50
+    }
+  },
+  {
+    "name": "Kleavor",
+    "slug": "kleavor",
+    "types": [
+      "Bug",
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 135,
+      "defense": 95,
+      "spAttack": 45,
+      "spDefense": 70,
+      "speed": 85
+    }
+  },
+  {
+    "name": "Klefki",
+    "slug": "klefki",
+    "types": [
+      "Steel",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 57,
+      "attack": 80,
+      "defense": 91,
+      "spAttack": 80,
+      "spDefense": 87,
+      "speed": 75
+    }
+  },
+  {
+    "name": "Kommo-o",
+    "slug": "kommoo",
+    "types": [
+      "Dragon",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 110,
+      "defense": 125,
+      "spAttack": 100,
+      "spDefense": 105,
+      "speed": 85
+    }
+  },
+  {
+    "name": "Krookodile",
+    "slug": "krookodile",
+    "types": [
+      "Ground",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 117,
+      "defense": 80,
+      "spAttack": 65,
+      "spDefense": 70,
+      "speed": 92
+    }
+  },
+  {
+    "name": "Leafeon",
+    "slug": "leafeon",
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 110,
+      "defense": 130,
+      "spAttack": 60,
+      "spDefense": 65,
+      "speed": 95
+    }
+  },
+  {
+    "name": "Liepard",
+    "slug": "liepard",
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 64,
+      "attack": 88,
+      "defense": 50,
+      "spAttack": 88,
+      "spDefense": 50,
+      "speed": 106
+    }
+  },
+  {
+    "name": "Lopunny",
+    "slug": "lopunny",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 76,
+      "defense": 84,
+      "spAttack": 54,
+      "spDefense": 96,
+      "speed": 105
+    },
+    "megaForms": [
+      {
+        "name": "Lopunny-Mega",
+        "slug": "lopunnymega",
+        "baseStats": {
+          "hp": 65,
+          "attack": 136,
+          "defense": 94,
+          "spAttack": 54,
+          "spDefense": 96,
+          "speed": 135
+        }
+      }
+    ]
+  },
+  {
+    "name": "Lucario",
+    "slug": "lucario",
+    "types": [
+      "Fighting",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 70,
+      "spAttack": 115,
+      "spDefense": 70,
+      "speed": 90
+    },
+    "megaForms": [
+      {
+        "name": "Lucario-Mega",
+        "slug": "lucariomega",
+        "baseStats": {
+          "hp": 70,
+          "attack": 145,
+          "defense": 88,
+          "spAttack": 140,
+          "spDefense": 70,
+          "speed": 112
+        }
+      },
+      {
+        "name": "Lucario-Mega-Z",
+        "slug": "lucariomegaz",
+        "baseStats": {
+          "hp": 70,
+          "attack": 100,
+          "defense": 70,
+          "spAttack": 164,
+          "spDefense": 70,
+          "speed": 151
+        }
+      }
+    ]
+  },
+  {
+    "name": "Luxray",
+    "slug": "luxray",
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 79,
+      "spAttack": 95,
+      "spDefense": 79,
+      "speed": 70
+    }
+  },
+  {
+    "name": "Lycanroc",
+    "slug": "lycanroc",
+    "types": [
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 115,
+      "defense": 65,
+      "spAttack": 55,
+      "spDefense": 65,
+      "speed": 112
+    }
+  },
+  {
+    "name": "Machamp",
+    "slug": "machamp",
+    "types": [
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "attack": 130,
+      "defense": 80,
+      "spAttack": 65,
+      "spDefense": 85,
+      "speed": 55
+    }
+  },
+  {
+    "name": "Mamoswine",
+    "slug": "mamoswine",
+    "types": [
+      "Ice",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "attack": 130,
+      "defense": 80,
+      "spAttack": 70,
+      "spDefense": 60,
+      "speed": 80
+    }
+  },
+  {
+    "name": "Manectric",
+    "slug": "manectric",
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 75,
+      "defense": 60,
+      "spAttack": 105,
+      "spDefense": 60,
+      "speed": 105
+    },
+    "megaForms": [
+      {
+        "name": "Manectric-Mega",
+        "slug": "manectricmega",
+        "baseStats": {
+          "hp": 70,
+          "attack": 75,
+          "defense": 80,
+          "spAttack": 135,
+          "spDefense": 80,
+          "speed": 135
+        }
+      }
+    ]
+  },
+  {
+    "name": "Maushold",
+    "slug": "maushold",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 74,
+      "attack": 75,
+      "defense": 70,
+      "spAttack": 65,
+      "spDefense": 75,
+      "speed": 111
+    }
+  },
+  {
+    "name": "Medicham",
+    "slug": "medicham",
+    "types": [
+      "Fighting",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 75,
+      "spAttack": 60,
+      "spDefense": 75,
+      "speed": 80
+    },
+    "megaForms": [
+      {
+        "name": "Medicham-Mega",
+        "slug": "medichammega",
+        "baseStats": {
+          "hp": 60,
+          "attack": 100,
+          "defense": 85,
+          "spAttack": 80,
+          "spDefense": 85,
+          "speed": 100
+        }
+      }
+    ]
+  },
+  {
+    "name": "Meganium",
+    "slug": "meganium",
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 100,
+      "spAttack": 83,
+      "spDefense": 100,
+      "speed": 80
+    },
+    "megaForms": [
+      {
+        "name": "Meganium-Mega",
+        "slug": "meganiummega",
+        "baseStats": {
+          "hp": 80,
+          "attack": 92,
+          "defense": 115,
+          "spAttack": 143,
+          "spDefense": 115,
+          "speed": 80
+        }
+      }
+    ]
+  },
+  {
+    "name": "Meowscarada",
+    "slug": "meowscarada",
+    "types": [
+      "Grass",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 76,
+      "attack": 110,
+      "defense": 70,
+      "spAttack": 81,
+      "spDefense": 70,
+      "speed": 123
+    }
+  },
+  {
+    "name": "Meowstic",
+    "slug": "meowstic",
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 74,
+      "attack": 48,
+      "defense": 76,
+      "spAttack": 83,
+      "spDefense": 81,
+      "speed": 104
+    },
+    "megaForms": [
+      {
+        "name": "Meowstic-M-Mega",
+        "slug": "meowsticmmega",
+        "baseStats": {
+          "hp": 74,
+          "attack": 48,
+          "defense": 76,
+          "spAttack": 143,
+          "spDefense": 101,
+          "speed": 124
+        }
+      },
+      {
+        "name": "Meowstic-F-Mega",
+        "slug": "meowsticfmega",
+        "baseStats": {
+          "hp": 74,
+          "attack": 48,
+          "defense": 76,
+          "spAttack": 143,
+          "spDefense": 101,
+          "speed": 124
+        }
+      }
+    ]
+  },
+  {
+    "name": "Milotic",
+    "slug": "milotic",
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 60,
+      "defense": 79,
+      "spAttack": 100,
+      "spDefense": 125,
+      "speed": 81
+    }
+  },
+  {
+    "name": "Mimikyu",
+    "slug": "mimikyu",
+    "types": [
+      "Ghost",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "attack": 90,
+      "defense": 80,
+      "spAttack": 50,
+      "spDefense": 105,
+      "speed": 96
+    }
+  },
+  {
+    "name": "Morpeko",
+    "slug": "morpeko",
+    "types": [
+      "Electric",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 58,
+      "attack": 95,
+      "defense": 58,
+      "spAttack": 70,
+      "spDefense": 58,
+      "speed": 97
+    }
+  },
+  {
+    "name": "Mudsdale",
+    "slug": "mudsdale",
+    "types": [
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "attack": 125,
+      "defense": 100,
+      "spAttack": 55,
+      "spDefense": 85,
+      "speed": 35
+    }
+  },
+  {
+    "name": "Ninetales",
+    "slug": "ninetales",
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 73,
+      "attack": 76,
+      "defense": 75,
+      "spAttack": 81,
+      "spDefense": 100,
+      "speed": 100
+    }
+  },
+  {
+    "name": "Noivern",
+    "slug": "noivern",
+    "types": [
+      "Flying",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 70,
+      "defense": 80,
+      "spAttack": 97,
+      "spDefense": 80,
+      "speed": 123
+    }
+  },
+  {
+    "name": "Oranguru",
+    "slug": "oranguru",
+    "types": [
+      "Normal",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "attack": 60,
+      "defense": 80,
+      "spAttack": 90,
+      "spDefense": 110,
+      "speed": 60
+    }
+  },
+  {
+    "name": "Orthworm",
+    "slug": "orthworm",
+    "types": [
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 145,
+      "spAttack": 60,
+      "spDefense": 55,
+      "speed": 65
+    }
+  },
+  {
+    "name": "Palafin",
+    "slug": "palafin",
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "attack": 70,
+      "defense": 72,
+      "spAttack": 53,
+      "spDefense": 62,
+      "speed": 100
+    }
+  },
+  {
+    "name": "Pangoro",
+    "slug": "pangoro",
+    "types": [
+      "Fighting",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 124,
+      "defense": 78,
+      "spAttack": 69,
+      "spDefense": 71,
+      "speed": 58
+    }
+  },
+  {
+    "name": "Passimian",
+    "slug": "passimian",
+    "types": [
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "attack": 120,
+      "defense": 90,
+      "spAttack": 40,
+      "spDefense": 60,
+      "speed": 80
+    }
+  },
+  {
+    "name": "Patrat",
+    "slug": "patrat",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 45,
+      "attack": 55,
+      "defense": 39,
+      "spAttack": 35,
+      "spDefense": 39,
+      "speed": 42
+    }
+  },
+  {
+    "name": "Pelipper",
+    "slug": "pelipper",
+    "types": [
+      "Water",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 100,
+      "spAttack": 95,
+      "spDefense": 70,
+      "speed": 65
+    }
+  },
+  {
+    "name": "Pidgeot",
+    "slug": "pidgeot",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 83,
+      "attack": 80,
+      "defense": 75,
+      "spAttack": 70,
+      "spDefense": 70,
+      "speed": 101
+    },
+    "megaForms": [
+      {
+        "name": "Pidgeot-Mega",
+        "slug": "pidgeotmega",
+        "baseStats": {
+          "hp": 83,
+          "attack": 80,
+          "defense": 80,
+          "spAttack": 135,
+          "spDefense": 80,
+          "speed": 121
+        }
+      }
+    ]
+  },
+  {
+    "name": "Pikachu",
+    "slug": "pikachu",
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 40,
+      "spAttack": 50,
+      "spDefense": 50,
+      "speed": 90
+    }
+  },
+  {
+    "name": "Pinsir",
+    "slug": "pinsir",
+    "types": [
+      "Bug"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 125,
+      "defense": 100,
+      "spAttack": 55,
+      "spDefense": 70,
+      "speed": 85
+    },
+    "megaForms": [
+      {
+        "name": "Pinsir-Mega",
+        "slug": "pinsirmega",
+        "baseStats": {
+          "hp": 65,
+          "attack": 155,
+          "defense": 120,
+          "spAttack": 65,
+          "spDefense": 90,
+          "speed": 105
+        }
+      }
+    ]
+  },
+  {
+    "name": "Politoed",
+    "slug": "politoed",
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "attack": 75,
+      "defense": 75,
+      "spAttack": 90,
+      "spDefense": 100,
+      "speed": 70
+    }
+  },
+  {
+    "name": "Polteageist",
+    "slug": "polteageist",
+    "types": [
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 65,
+      "spAttack": 134,
+      "spDefense": 114,
+      "speed": 70
+    }
+  },
+  {
+    "name": "Primarina",
+    "slug": "primarina",
+    "types": [
+      "Water",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 74,
+      "defense": 74,
+      "spAttack": 126,
+      "spDefense": 116,
+      "speed": 60
+    }
+  },
+  {
+    "name": "Quaquaval",
+    "slug": "quaquaval",
+    "types": [
+      "Water",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 120,
+      "defense": 80,
+      "spAttack": 85,
+      "spDefense": 75,
+      "speed": 85
+    }
+  },
+  {
+    "name": "Raichu",
+    "slug": "raichu",
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 55,
+      "spAttack": 90,
+      "spDefense": 80,
+      "speed": 110
+    },
+    "megaForms": [
+      {
+        "name": "Raichu-Mega-X",
+        "slug": "raichumegax",
+        "baseStats": {
+          "hp": 60,
+          "attack": 135,
+          "defense": 95,
+          "spAttack": 90,
+          "spDefense": 95,
+          "speed": 110
+        }
+      },
+      {
+        "name": "Raichu-Mega-Y",
+        "slug": "raichumegay",
+        "baseStats": {
+          "hp": 60,
+          "attack": 100,
+          "defense": 55,
+          "spAttack": 160,
+          "spDefense": 80,
+          "speed": 130
+        }
+      }
+    ]
+  },
+  {
+    "name": "Rampardos",
+    "slug": "rampardos",
+    "types": [
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 97,
+      "attack": 165,
+      "defense": 60,
+      "spAttack": 65,
+      "spDefense": 50,
+      "speed": 58
+    }
+  },
+  {
+    "name": "Reuniclus",
+    "slug": "reuniclus",
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "attack": 65,
+      "defense": 75,
+      "spAttack": 125,
+      "spDefense": 85,
+      "speed": 30
+    }
+  },
+  {
+    "name": "Rhyperior",
+    "slug": "rhyperior",
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 115,
+      "attack": 140,
+      "defense": 130,
+      "spAttack": 55,
+      "spDefense": 55,
+      "speed": 40
+    }
+  },
+  {
+    "name": "Roserade",
+    "slug": "roserade",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 70,
+      "defense": 65,
+      "spAttack": 125,
+      "spDefense": 105,
+      "speed": 90
+    }
+  },
+  {
+    "name": "Rotom",
+    "slug": "rotom",
+    "types": [
+      "Electric",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 77,
+      "spAttack": 95,
+      "spDefense": 77,
+      "speed": 91
+    }
+  },
+  {
+    "name": "Runerigus",
+    "slug": "runerigus",
+    "types": [
+      "Ground",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 58,
+      "attack": 95,
+      "defense": 145,
+      "spAttack": 50,
+      "spDefense": 105,
+      "speed": 30
+    }
+  },
+  {
+    "name": "Sableye",
+    "slug": "sableye",
+    "types": [
+      "Dark",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 75,
+      "spAttack": 65,
+      "spDefense": 65,
+      "speed": 50
+    },
+    "megaForms": [
+      {
+        "name": "Sableye-Mega",
+        "slug": "sableyemega",
+        "baseStats": {
+          "hp": 50,
+          "attack": 85,
+          "defense": 125,
+          "spAttack": 85,
+          "spDefense": 115,
+          "speed": 20
+        }
+      }
+    ]
+  },
+  {
+    "name": "Salazzle",
+    "slug": "salazzle",
+    "types": [
+      "Poison",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "attack": 64,
+      "defense": 60,
+      "spAttack": 111,
+      "spDefense": 60,
+      "speed": 117
+    }
+  },
+  {
+    "name": "Samurott",
+    "slug": "samurott",
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 100,
+      "defense": 85,
+      "spAttack": 108,
+      "spDefense": 70,
+      "speed": 70
+    }
+  },
+  {
+    "name": "Sandaconda",
+    "slug": "sandaconda",
+    "types": [
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "attack": 107,
+      "defense": 125,
+      "spAttack": 65,
+      "spDefense": 70,
+      "speed": 71
+    }
+  },
+  {
+    "name": "Scizor",
+    "slug": "scizor",
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 130,
+      "defense": 100,
+      "spAttack": 55,
+      "spDefense": 80,
+      "speed": 65
+    },
+    "megaForms": [
+      {
+        "name": "Scizor-Mega",
+        "slug": "scizormega",
+        "baseStats": {
+          "hp": 70,
+          "attack": 150,
+          "defense": 140,
+          "spAttack": 65,
+          "spDefense": 100,
+          "speed": 75
+        }
+      }
+    ]
+  },
+  {
+    "name": "Scovillain",
+    "slug": "scovillain",
+    "types": [
+      "Grass",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 108,
+      "defense": 65,
+      "spAttack": 108,
+      "spDefense": 65,
+      "speed": 75
+    },
+    "megaForms": [
+      {
+        "name": "Scovillain-Mega",
+        "slug": "scovillainmega",
+        "baseStats": {
+          "hp": 65,
+          "attack": 138,
+          "defense": 85,
+          "spAttack": 138,
+          "spDefense": 85,
+          "speed": 75
+        }
+      }
+    ]
+  },
+  {
+    "name": "Serperior",
+    "slug": "serperior",
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 75,
+      "defense": 95,
+      "spAttack": 75,
+      "spDefense": 95,
+      "speed": 113
+    }
+  },
+  {
+    "name": "Sharpedo",
+    "slug": "sharpedo",
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 120,
+      "defense": 40,
+      "spAttack": 95,
+      "spDefense": 40,
+      "speed": 95
+    },
+    "megaForms": [
+      {
+        "name": "Sharpedo-Mega",
+        "slug": "sharpedomega",
+        "baseStats": {
+          "hp": 70,
+          "attack": 140,
+          "defense": 70,
+          "spAttack": 110,
+          "spDefense": 65,
+          "speed": 105
+        }
+      }
+    ]
+  },
+  {
+    "name": "Simipour",
+    "slug": "simipour",
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 63,
+      "spAttack": 98,
+      "spDefense": 63,
+      "speed": 101
+    }
+  },
+  {
+    "name": "Simisage",
+    "slug": "simisage",
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 63,
+      "spAttack": 98,
+      "spDefense": 63,
+      "speed": 101
+    }
+  },
+  {
+    "name": "Simisear",
+    "slug": "simisear",
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 63,
+      "spAttack": 98,
+      "spDefense": 63,
+      "speed": 101
+    }
+  },
+  {
+    "name": "Sinistcha",
+    "slug": "sinistcha",
+    "types": [
+      "Grass",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 71,
+      "attack": 60,
+      "defense": 106,
+      "spAttack": 121,
+      "spDefense": 80,
+      "speed": 70
+    }
+  },
+  {
+    "name": "Skarmory",
+    "slug": "skarmory",
+    "types": [
+      "Steel",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 80,
+      "defense": 140,
+      "spAttack": 40,
+      "spDefense": 70,
+      "speed": 70
+    },
+    "megaForms": [
+      {
+        "name": "Skarmory-Mega",
+        "slug": "skarmorymega",
+        "baseStats": {
+          "hp": 65,
+          "attack": 140,
+          "defense": 110,
+          "spAttack": 40,
+          "spDefense": 100,
+          "speed": 110
+        }
+      }
+    ]
+  },
+  {
+    "name": "Skeledirge",
+    "slug": "skeledirge",
+    "types": [
+      "Fire",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 104,
+      "attack": 75,
+      "defense": 100,
+      "spAttack": 110,
+      "spDefense": 75,
+      "speed": 66
+    }
+  },
+  {
+    "name": "Slowbro",
+    "slug": "slowbro",
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 75,
+      "defense": 110,
+      "spAttack": 100,
+      "spDefense": 80,
+      "speed": 30
+    },
+    "megaForms": [
+      {
+        "name": "Slowbro-Mega",
+        "slug": "slowbromega",
+        "baseStats": {
+          "hp": 95,
+          "attack": 75,
+          "defense": 180,
+          "spAttack": 130,
+          "spDefense": 80,
+          "speed": 30
+        }
+      }
+    ]
+  },
+  {
+    "name": "Slowking",
+    "slug": "slowking",
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 75,
+      "defense": 80,
+      "spAttack": 100,
+      "spDefense": 110,
+      "speed": 30
+    }
+  },
+  {
+    "name": "Slurpuff",
+    "slug": "slurpuff",
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 82,
+      "attack": 80,
+      "defense": 86,
+      "spAttack": 85,
+      "spDefense": 75,
+      "speed": 72
+    }
+  },
+  {
+    "name": "Sneasler",
+    "slug": "sneasler",
+    "types": [
+      "Fighting",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 130,
+      "defense": 60,
+      "spAttack": 40,
+      "spDefense": 80,
+      "speed": 120
+    }
+  },
+  {
+    "name": "Snorlax",
+    "slug": "snorlax",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 160,
+      "attack": 110,
+      "defense": 65,
+      "spAttack": 65,
+      "spDefense": 110,
+      "speed": 30
+    }
+  },
+  {
+    "name": "Spiritomb",
+    "slug": "spiritomb",
+    "types": [
+      "Ghost",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "attack": 92,
+      "defense": 108,
+      "spAttack": 92,
+      "spDefense": 108,
+      "speed": 35
+    }
+  },
+  {
+    "name": "Starmie",
+    "slug": "starmie",
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 85,
+      "spAttack": 100,
+      "spDefense": 85,
+      "speed": 115
+    },
+    "megaForms": [
+      {
+        "name": "Starmie-Mega",
+        "slug": "starmiemega",
+        "baseStats": {
+          "hp": 60,
+          "attack": 140,
+          "defense": 105,
+          "spAttack": 130,
+          "spDefense": 105,
+          "speed": 120
+        }
+      }
+    ]
+  },
+  {
+    "name": "Steelix",
+    "slug": "steelix",
+    "types": [
+      "Steel",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 85,
+      "defense": 200,
+      "spAttack": 55,
+      "spDefense": 65,
+      "speed": 30
+    },
+    "megaForms": [
+      {
+        "name": "Steelix-Mega",
+        "slug": "steelixmega",
+        "baseStats": {
+          "hp": 75,
+          "attack": 125,
+          "defense": 230,
+          "spAttack": 55,
+          "spDefense": 95,
+          "speed": 30
+        }
+      }
+    ]
+  },
+  {
+    "name": "Stunfisk",
+    "slug": "stunfisk",
+    "types": [
+      "Ground",
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 109,
+      "attack": 66,
+      "defense": 84,
+      "spAttack": 81,
+      "spDefense": 99,
+      "speed": 32
+    }
+  },
+  {
+    "name": "Sylveon",
+    "slug": "sylveon",
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 65,
+      "defense": 65,
+      "spAttack": 110,
+      "spDefense": 130,
+      "speed": 60
+    }
+  },
+  {
+    "name": "Talonflame",
+    "slug": "talonflame",
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "attack": 81,
+      "defense": 71,
+      "spAttack": 74,
+      "spDefense": 69,
+      "speed": 126
+    }
+  },
+  {
+    "name": "Tauros",
+    "slug": "tauros",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 95,
+      "spAttack": 40,
+      "spDefense": 70,
+      "speed": 110
+    }
+  },
+  {
+    "name": "Tinkaton",
+    "slug": "tinkaton",
+    "types": [
+      "Fairy",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 75,
+      "defense": 77,
+      "spAttack": 70,
+      "spDefense": 105,
+      "speed": 94
+    }
+  },
+  {
+    "name": "Torkoal",
+    "slug": "torkoal",
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 140,
+      "spAttack": 85,
+      "spDefense": 70,
+      "speed": 20
+    }
+  },
+  {
+    "name": "Torterra",
+    "slug": "torterra",
+    "types": [
+      "Grass",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 109,
+      "defense": 105,
+      "spAttack": 75,
+      "spDefense": 85,
+      "speed": 56
+    }
+  },
+  {
+    "name": "Toucannon",
+    "slug": "toucannon",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 75,
+      "spAttack": 75,
+      "spDefense": 75,
+      "speed": 60
+    }
+  },
+  {
+    "name": "Toxapex",
+    "slug": "toxapex",
+    "types": [
+      "Poison",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "attack": 63,
+      "defense": 152,
+      "spAttack": 53,
+      "spDefense": 142,
+      "speed": 35
+    }
+  },
+  {
+    "name": "Toxicroak",
+    "slug": "toxicroak",
+    "types": [
+      "Poison",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 83,
+      "attack": 106,
+      "defense": 65,
+      "spAttack": 86,
+      "spDefense": 65,
+      "speed": 85
+    }
+  },
+  {
+    "name": "Trevenant",
+    "slug": "trevenant",
+    "types": [
+      "Ghost",
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 110,
+      "defense": 76,
+      "spAttack": 65,
+      "spDefense": 82,
+      "speed": 56
+    }
+  },
+  {
+    "name": "Tsareena",
+    "slug": "tsareena",
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "attack": 120,
+      "defense": 98,
+      "spAttack": 50,
+      "spDefense": 98,
+      "speed": 72
+    }
+  },
+  {
+    "name": "Typhlosion",
+    "slug": "typhlosion",
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "attack": 84,
+      "defense": 78,
+      "spAttack": 109,
+      "spDefense": 85,
+      "speed": 100
+    }
+  },
+  {
+    "name": "Tyranitar",
+    "slug": "tyranitar",
+    "types": [
+      "Rock",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "attack": 134,
+      "defense": 110,
+      "spAttack": 95,
+      "spDefense": 100,
+      "speed": 61
+    },
+    "megaForms": [
+      {
+        "name": "Tyranitar-Mega",
+        "slug": "tyranitarmega",
+        "baseStats": {
+          "hp": 100,
+          "attack": 164,
+          "defense": 150,
+          "spAttack": 95,
+          "spDefense": 120,
+          "speed": 71
+        }
+      }
+    ]
+  },
+  {
+    "name": "Tyrantrum",
+    "slug": "tyrantrum",
+    "types": [
+      "Rock",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 82,
+      "attack": 121,
+      "defense": 119,
+      "spAttack": 69,
+      "spDefense": 59,
+      "speed": 71
+    }
+  },
+  {
+    "name": "Umbreon",
+    "slug": "umbreon",
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 65,
+      "defense": 110,
+      "spAttack": 60,
+      "spDefense": 130,
+      "speed": 65
+    }
+  },
+  {
+    "name": "Vanilluxe",
+    "slug": "vanilluxe",
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 71,
+      "attack": 95,
+      "defense": 85,
+      "spAttack": 110,
+      "spDefense": 95,
+      "speed": 79
+    }
+  },
+  {
+    "name": "Vaporeon",
+    "slug": "vaporeon",
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 130,
+      "attack": 65,
+      "defense": 60,
+      "spAttack": 110,
+      "spDefense": 95,
+      "speed": 65
+    }
+  },
+  {
+    "name": "Venusaur",
+    "slug": "venusaur",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 83,
+      "spAttack": 100,
+      "spDefense": 100,
+      "speed": 80
+    },
+    "megaForms": [
+      {
+        "name": "Venusaur-Mega",
+        "slug": "venusaurmega",
+        "baseStats": {
+          "hp": 80,
+          "attack": 100,
+          "defense": 123,
+          "spAttack": 122,
+          "spDefense": 120,
+          "speed": 80
+        }
+      }
+    ]
+  },
+  {
+    "name": "Victreebel",
+    "slug": "victreebel",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "spAttack": 100,
+      "spDefense": 70,
+      "speed": 70
+    },
+    "megaForms": [
+      {
+        "name": "Victreebel-Mega",
+        "slug": "victreebelmega",
+        "baseStats": {
+          "hp": 80,
+          "attack": 125,
+          "defense": 85,
+          "spAttack": 135,
+          "spDefense": 95,
+          "speed": 70
+        }
+      }
+    ]
+  },
+  {
+    "name": "Vivillon",
+    "slug": "vivillon",
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 52,
+      "defense": 50,
+      "spAttack": 90,
+      "spDefense": 50,
+      "speed": 89
+    }
+  },
+  {
+    "name": "Volcarona",
+    "slug": "volcarona",
+    "types": [
+      "Bug",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 60,
+      "defense": 65,
+      "spAttack": 135,
+      "spDefense": 105,
+      "speed": 100
+    }
+  },
+  {
+    "name": "Weavile",
+    "slug": "weavile",
+    "types": [
+      "Dark",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 120,
+      "defense": 65,
+      "spAttack": 45,
+      "spDefense": 85,
+      "speed": 125
+    }
+  },
+  {
+    "name": "Whimsicott",
+    "slug": "whimsicott",
+    "types": [
+      "Grass",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 67,
+      "defense": 85,
+      "spAttack": 77,
+      "spDefense": 75,
+      "speed": 116
+    }
+  },
+  {
+    "name": "Wyrdeer",
+    "slug": "wyrdeer",
+    "types": [
+      "Normal",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 103,
+      "attack": 105,
+      "defense": 72,
+      "spAttack": 105,
+      "spDefense": 75,
+      "speed": 65
+    }
+  },
+  {
+    "name": "Zoroark",
+    "slug": "zoroark",
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 105,
+      "defense": 60,
+      "spAttack": 120,
+      "spDefense": 60,
+      "speed": 105
+    }
+  }
+]
