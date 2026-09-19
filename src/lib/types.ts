@@ -69,6 +69,7 @@ export interface OpponentMegaForm {
   baseStats: BaseStats;
   effectiveRange: SpeedRange;
   enabled: boolean;
+  choiceScarf: boolean;
 }
 
 export interface OpponentPokemon {
@@ -79,6 +80,7 @@ export interface OpponentPokemon {
   constraints: SpeedConstraint[];
   effectiveRange: SpeedRange;
   enabled: boolean;
+  choiceScarf: boolean;
   megaForms: OpponentMegaForm[];
 }
 

@@ -42,13 +42,14 @@ export function calcMySpeed(
   return applyModifiers(baseSpeed(base, statPoints, alignment), mods);
 }
 
-export function calcSpeedRange(base: number): SpeedRange {
+export function calcSpeedRange(base: number, choiceScarf = false): SpeedRange {
+  const scarf = (n: number) => choiceScarf ? Math.floor(n * 1.5) : n;
   return {
-    minMinus:   Math.floor((base + 20) * 0.9),
-    minNeutral: base + 20,
-    minPlus:    Math.floor((base + 20) * 1.1),
-    maxNeutral: base + 52,
-    maxPlus:    Math.floor((base + 52) * 1.1),
+    minMinus:   scarf(Math.floor((base + 20) * 0.9)),
+    minNeutral: scarf(base + 20),
+    minPlus:    scarf(Math.floor((base + 20) * 1.1)),
+    maxNeutral: scarf(base + 52),
+    maxPlus:    scarf(Math.floor((base + 52) * 1.1)),
   };
 }
 

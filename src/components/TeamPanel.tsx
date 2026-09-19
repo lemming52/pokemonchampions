@@ -188,7 +188,8 @@ export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
       name: m.name,
       baseStats: m.baseStats,
       effectiveRange: calcSpeedRange(m.baseStats.speed),
-      enabled: false, // mega off by default for opponent
+      enabled: false,
+      choiceScarf: false,
     }));
     onChange([...team, {
       id: crypto.randomUUID(),
@@ -198,12 +199,21 @@ export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
       constraints: [],
       effectiveRange: calcSpeedRange(data.baseStats.speed),
       enabled: true,
+      choiceScarf: false,
       megaForms,
     }]);
   }
 
   function patchOpponent(id: string, changes: Partial<OpponentPokemon>) {
-    onChange(team.map(p => p.id === id ? { ...p, ...changes } : p));
+    onChange(team.map(p => {
+      if (p.id !== id) return p;
+      const u = { ...p, ...changes };
+      // recompute range if scarf changed
+      if ('choiceScarf' in changes) {
+        u.effectiveRange = calcSpeedRange(u.baseStats.speed, u.choiceScarf);
+      }
+      return u;
+    }));
   }
 
   function patchMega(id: string, megaSlug: string, megaChanges: Partial<OpponentMegaForm>) {
@@ -211,7 +221,14 @@ export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
       if (p.id !== id) return p;
       return {
         ...p,
-        megaForms: p.megaForms.map(m => m.slug === megaSlug ? { ...m, ...megaChanges } : m),
+        megaForms: p.megaForms.map(m => {
+          if (m.slug !== megaSlug) return m;
+          const u = { ...m, ...megaChanges };
+          if ('choiceScarf' in megaChanges) {
+            u.effectiveRange = calcSpeedRange(u.baseStats.speed, u.choiceScarf);
+          }
+          return u;
+        }),
       };
     }));
   }
@@ -256,7 +273,22 @@ export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
                   />
                 </div>
                 <div className="text-right">
-                  <div className="text-sm font-semibold" style={{ color: main }}>{p.name}</div>
+                  <div className="flex items-center justify-end gap-2">
+                    <label
+                      className="flex items-center gap-1 cursor-pointer select-none"
+                      title="Choice Scarf: ×1.5 speed"
+                    >
+                      <input
+                        type="checkbox"
+                        checked={p.choiceScarf}
+                        onChange={e => patchOpponent(p.id, { choiceScarf: e.target.checked })}
+                        style={{ accentColor: '#f59e0b' }}
+                        className="cursor-pointer"
+                      />
+                      <span className="text-xs font-medium" style={{ color: '#b45309' }}>Scarf</span>
+                    </label>
+                    <div className="text-sm font-semibold" style={{ color: main }}>{p.name}</div>
+                  </div>
                   <div
                     className="text-xs tabular-nums mt-0.5 leading-relaxed"
                     style={{ color: main, opacity: 0.75 }}
@@ -289,9 +321,7 @@ export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
                     color={main}
                   />
                   <div className="text-right">
-                    <div className="text-xs font-semibold" style={{ color: main }}>
-                      {m.name}
-                    </div>
+                    <div className="text-xs font-semibold" style={{ color: main }}>{m.name}</div>
                     <div
                       className="text-xs tabular-nums mt-0.5"
                       style={{ color: main, opacity: 0.65 }}

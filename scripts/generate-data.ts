@@ -1,8 +1,17 @@
 /**
  * Fetches the Regulation M-A list from Serebii and builds regulationMA.json.
  * Run with: npm run generate-data
+ *
+ * Serebii's page is a work-in-progress. Add @pkmn/dex IDs here for any
+ * Pokemon confirmed in the regulation that Serebii hasn't documented yet.
  */
 import { Dex } from '@pkmn/dex';
+
+const MANUAL_ADDITIONS: string[] = [
+  'watchog',
+  'zoroarkhisui',
+  // add more here as needed
+];
 import { writeFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
@@ -49,7 +58,14 @@ interface BaseStats {
   spAttack: number; spDefense: number; speed: number;
 }
 
-function extractStats(s: typeof Dex.species.get extends (n: string) => infer R ? R : never): BaseStats {
+type Species = ReturnType<typeof Dex.species.get>;
+
+function statKey(s: Species): string {
+  const b = s.baseStats;
+  return `${b.hp},${b.atk},${b.def},${b.spa},${b.spd},${b.spe}`;
+}
+
+function extractStats(s: Species): BaseStats {
   return {
     hp: s.baseStats.hp,
     attack: s.baseStats.atk,
@@ -71,15 +87,21 @@ interface PokemonEntry {
 const serebiiSlugs = await fetchRegulationSlugs();
 console.log(`Fetched ${serebiiSlugs.length} slugs from Serebii`);
 
+// Merge manual additions (already in dex ID format, skip if Serebii already has them)
+const serebiiDexIds = new Set(serebiiSlugs.map(serebiiToDexId));
+const allDexIds = [
+  ...serebiiSlugs.map(serebiiToDexId),
+  ...MANUAL_ADDITIONS.filter(id => !serebiiDexIds.has(id)),
+];
+
 const entries: PokemonEntry[] = [];
 const missing: string[] = [];
 
-for (const serebiiSlug of serebiiSlugs) {
-  const dexId = serebiiToDexId(serebiiSlug);
+for (const dexId of allDexIds) {
   const species = Dex.species.get(dexId);
 
   if (!species.exists) {
-    missing.push(`${serebiiSlug} → ${dexId}`);
+    missing.push(dexId);
     continue;
   }
 
@@ -100,6 +122,28 @@ for (const serebiiSlug of serebiiSlugs) {
     baseStats: extractStats(species),
     ...(megaForms.length > 0 ? { megaForms } : {}),
   });
+
+  // Add alternate non-mega forms that differ in stats or types (excludes cosmetic variants)
+  const baseTypeKey  = [...species.types].sort().join(',');
+  const baseStatKey  = statKey(species);
+  const processedIds = new Set(allDexIds); // don't re-add something already in the main list
+
+  for (const formeName of (species.otherFormes ?? [])) {
+    if (/mega/i.test(formeName)) continue;
+    const form = Dex.species.get(formeName);
+    if (!form.exists || processedIds.has(form.id)) continue;
+    // Only include if stats or types differ — skips cosmetic-only forms
+    const sameStats = statKey(form) === baseStatKey;
+    const sameTypes = [...form.types].sort().join(',') === baseTypeKey;
+    if (sameStats && sameTypes) continue;
+    processedIds.add(form.id);
+    entries.push({
+      name: form.name,
+      slug: form.id,
+      types: form.types,
+      baseStats: extractStats(form),
+    });
+  }
 }
 
 entries.sort((a, b) => a.name.localeCompare(b.name));
