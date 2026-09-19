@@ -1,0 +1,206 @@
+{
+  "myTeam": [
+    {
+      "id": "c96966de-2c21-42bb-b057-9b4a5447aecb",
+      "name": "Tauros-Paldea-Combat",
+      "slug": "taurospaldeacombat",
+      "baseStats": {
+        "hp": 75,
+        "attack": 110,
+        "defense": 105,
+        "spAttack": 30,
+        "spDefense": 70,
+        "speed": 100
+      },
+      "statPoints": 32,
+      "alignment": "plus",
+      "modifiers": {
+        "boostStage": 0,
+        "tailwind": false,
+        "abilityMod": 1,
+        "choiceScarf": false,
+        "ironBall": false,
+        "paralysis": false
+      },
+      "speed": 167,
+      "enabled": true,
+      "megaForms": [],
+      "megaEnabled": false
+    },
+    {
+      "id": "6d14fb9d-0ba8-4dc4-b809-447732a7110a",
+      "name": "Typhlosion-Hisui",
+      "slug": "typhlosionhisui",
+      "baseStats": {
+        "hp": 73,
+        "attack": 84,
+        "defense": 78,
+        "spAttack": 119,
+        "spDefense": 85,
+        "speed": 95
+      },
+      "statPoints": 32,
+      "alignment": "neutral",
+      "modifiers": {
+        "boostStage": 0,
+        "tailwind": false,
+        "abilityMod": 1,
+        "choiceScarf": true,
+        "ironBall": false,
+        "paralysis": false
+      },
+      "speed": 220,
+      "enabled": true,
+      "megaForms": [],
+      "megaEnabled": false
+    },
+    {
+      "id": "499af36c-0389-4c36-b9a1-e7d16fcdff18",
+      "name": "Archaludon",
+      "slug": "archaludon",
+      "baseStats": {
+        "hp": 90,
+        "attack": 105,
+        "defense": 130,
+        "spAttack": 125,
+        "spDefense": 65,
+        "speed": 85
+      },
+      "statPoints": 32,
+      "alignment": "neutral",
+      "modifiers": {
+        "boostStage": 0,
+        "tailwind": false,
+        "abilityMod": 1,
+        "choiceScarf": false,
+        "ironBall": false,
+        "paralysis": false
+      },
+      "speed": 137,
+      "enabled": true,
+      "megaForms": [],
+      "megaEnabled": false
+    },
+    {
+      "id": "60306bee-dfac-4fa2-a90d-ba6dee8eb429",
+      "name": "Kangaskhan",
+      "slug": "kangaskhan",
+      "baseStats": {
+        "hp": 105,
+        "attack": 95,
+        "defense": 80,
+        "spAttack": 40,
+        "spDefense": 80,
+        "speed": 90
+      },
+      "statPoints": 32,
+      "alignment": "neutral",
+      "modifiers": {
+        "boostStage": 0,
+        "tailwind": false,
+        "abilityMod": 1,
+        "choiceScarf": false,
+        "ironBall": false,
+        "paralysis": false
+      },
+      "speed": 142,
+      "enabled": true,
+      "megaForms": [
+        {
+          "name": "Kangaskhan-Mega",
+          "slug": "kangaskhanmega",
+          "baseStats": {
+            "hp": 105,
+            "attack": 125,
+            "defense": 100,
+            "spAttack": 60,
+            "spDefense": 100,
+            "speed": 100
+          }
+        }
+      ],
+      "megaEnabled": true
+    },
+    {
+      "id": "b9cd16e2-6ffb-4077-a0fa-4bcd152f22b5",
+      "name": "Meganium",
+      "slug": "meganium",
+      "baseStats": {
+        "hp": 80,
+        "attack": 82,
+        "defense": 100,
+        "spAttack": 83,
+        "spDefense": 100,
+        "speed": 80
+      },
+      "statPoints": 0,
+      "alignment": "neutral",
+      "modifiers": {
+        "boostStage": 0,
+        "tailwind": false,
+        "abilityMod": 1,
+        "choiceScarf": false,
+        "ironBall": false,
+        "paralysis": false
+      },
+      "speed": 100,
+      "enabled": true,
+      "megaForms": [
+        {
+          "name": "Meganium-Mega",
+          "slug": "meganiummega",
+          "baseStats": {
+            "hp": 80,
+            "attack": 92,
+            "defense": 115,
+            "spAttack": 143,
+            "spDefense": 115,
+            "speed": 80
+          }
+        }
+      ],
+      "megaEnabled": true
+    },
+    {
+      "id": "11cf71b2-32ed-4ef2-83ee-3c81483c0eb9",
+      "name": "Aerodactyl",
+      "slug": "aerodactyl",
+      "baseStats": {
+        "hp": 80,
+        "attack": 105,
+        "defense": 65,
+        "spAttack": 60,
+        "spDefense": 75,
+        "speed": 130
+      },
+      "statPoints": 32,
+      "alignment": "plus",
+      "modifiers": {
+        "boostStage": 0,
+        "tailwind": false,
+        "abilityMod": 1,
+        "choiceScarf": false,
+        "ironBall": false,
+        "paralysis": false
+      },
+      "speed": 200,
+      "enabled": true,
+      "megaForms": [
+        {
+          "name": "Aerodactyl-Mega",
+          "slug": "aerodactylmega",
+          "baseStats": {
+            "hp": 80,
+            "attack": 135,
+            "defense": 85,
+            "spAttack": 70,
+            "spDefense": 95,
+            "speed": 150
+          }
+        }
+      ],
+      "megaEnabled": true
+    }
+  ],
+  "opponentTeam": []
+}
