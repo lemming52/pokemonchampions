@@ -1,68 +1,90 @@
 /**
- * Fetches the Regulation M-A list from Serebii and builds regulationMA.json.
+ * Builds src/data/pokemon.json from Serebii's regulation pages.
  * Run with: npm run generate-data
  *
- * Serebii's page is a work-in-progress. Add @pkmn/dex IDs here for any
- * Pokemon confirmed in the regulation that Serebii hasn't documented yet.
+ * Each Serebii regulation page lists only what that regulation adds (Pokemon,
+ * regional/alternate forms and Mega Evolutions), so every entry is tagged with
+ * the regulation that introduced it and the app filters cumulatively.
+ *
+ * Add @pkmn/dex IDs to MANUAL_ADDITIONS for any Pokemon confirmed in a
+ * regulation that Serebii hasn't documented yet.
  */
 import { Dex } from '@pkmn/dex';
-
-const MANUAL_ADDITIONS: string[] = [
-  'watchog',
-  'zoroarkhisui',
-  // add more here as needed
-];
 import { writeFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { REGULATIONS, type Regulation } from '../src/lib/regulations';
+
+const MANUAL_ADDITIONS: Partial<Record<Regulation, string[]>> = {
+  'M-A': ['watchog'],
+};
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
-// ── fetch regulation list from Serebii ────────────────────────────────────────
+// ── fetch a regulation's additions from Serebii ───────────────────────────────
 
-async function fetchRegulationSlugs(): Promise<string[]> {
-  const res = await fetch('https://www.serebii.net/pokemonchampions/rankedbattle/regulationm-a.shtml', {
-    headers: { 'User-Agent': 'Mozilla/5.0' },
-  });
-  const buf = await res.arrayBuffer();
-  const html = new TextDecoder('latin1').decode(buf);
+interface SerebiiRow { slug: string; dexNum: string; suffix: string; }
 
-  // Extract /pokedex-champions/<slug>/ links
-  const matches = [...html.matchAll(/\/pokedex-champions\/([a-z0-9\-]+)\//g)].map(m => m[1]);
+async function fetchRegulationRows(regulation: Regulation): Promise<SerebiiRow[]> {
+  const url = `https://www.serebii.net/pokemonchampions/rankedbattle/regulation${regulation.toLowerCase()}.shtml`;
+  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+  if (!res.ok) throw new Error(`${url} → HTTP ${res.status}`);
+  const html = new TextDecoder('latin1').decode(await res.arrayBuffer());
 
-  // Deduplicate, filter non-Pokemon slugs
-  const seen = new Set<string>();
-  const slugs: string[] = [];
-  for (const s of matches) {
-    if (s === 'icon' || s === 'grass' || s === 'fire' || s === 'water' ||
-        s === 'normal' || s === 'electric' || s === 'ice' || s === 'fighting' ||
-        s === 'poison' || s === 'ground' || s === 'flying' || s === 'psychic' ||
-        s === 'bug' || s === 'rock' || s === 'ghost' || s === 'dragon' ||
-        s === 'dark' || s === 'steel' || s === 'fairy') continue;
-    if (!seen.has(s)) { seen.add(s); slugs.push(s); }
+  // Each row links the species page and shows a form-specific icon, e.g.
+  // /pokedex-champions/garchomp/"><img src="/pokedex-champions/icon/445-mz.png
+  const rowRe = /\/pokedex-champions\/([a-z0-9.'-]+)\/"><img src="\/pokedex-champions\/icon\/(\d+)(?:-([a-z0-9]+))?\.png/g;
+  return [...html.matchAll(rowRe)].map(m => ({ slug: m[1], dexNum: m[2], suffix: m[3] ?? '' }));
+}
+
+// ── Serebii row → @pkmn/dex species ──────────────────────────────────────────
+
+type Species = ReturnType<typeof Dex.species.get>;
+
+// Icon suffixes whose meaning depends on the species
+const SUFFIX_OVERRIDES: Record<string, string> = {
+  '128-p': 'taurospaldeacombat',
+  '128-b': 'taurospaldeablaze',
+  '128-a': 'taurospaldeaaqua',
+  '670-e': 'floetteeternal',
+};
+
+const FORM_SUFFIXES: Record<string, string> = {
+  a: 'alola', g: 'galar', h: 'hisui', l: 'lowkey', f: 'f',
+};
+
+const MEGA_SUFFIXES: Record<string, RegExp> = {
+  m: /-Mega$/, // also matches Meowstic-M-Mega / Meowstic-F-Mega
+  mx: /-Mega-X$/,
+  my: /-Mega-Y$/,
+  mz: /-Mega-Z$/,
+};
+
+/** Resolve a row to one or more dex species (a mega row can cover several, e.g. Meowstic M/F). */
+function resolveRow(row: SerebiiRow): { species: Species[]; isMega: boolean } {
+  const base = Dex.species.get(row.slug.replace(/[^a-z0-9]/g, ''));
+  if (!base.exists) return { species: [], isMega: false };
+
+  const override = SUFFIX_OVERRIDES[`${row.dexNum}-${row.suffix}`];
+  if (override) return { species: [Dex.species.get(override)], isMega: false };
+
+  if (row.suffix === '') return { species: [base], isMega: false };
+
+  const megaRe = MEGA_SUFFIXES[row.suffix];
+  if (megaRe) {
+    const megas = (base.otherFormes ?? []).filter(f => megaRe.test(f)).map(f => Dex.species.get(f));
+    return { species: megas, isMega: true };
   }
-  return slugs;
+
+  const form = Dex.species.get(base.id + (FORM_SUFFIXES[row.suffix] ?? row.suffix));
+  return { species: form.exists ? [form] : [], isMega: false };
 }
 
-// ── slug → @pkmn/dex ID conversion ───────────────────────────────────────────
-
-// Serebii uses kebab-case; @pkmn/dex uses lowercase alphanumeric only
-function serebiiToDexId(serebiiSlug: string): string {
-  return serebiiSlug.replace(/-/g, '').toLowerCase();
-}
-
-// ── stat extraction ───────────────────────────────────────────────────────────
+// ── output shape ──────────────────────────────────────────────────────────────
 
 interface BaseStats {
   hp: number; attack: number; defense: number;
   spAttack: number; spDefense: number; speed: number;
-}
-
-type Species = ReturnType<typeof Dex.species.get>;
-
-function statKey(s: Species): string {
-  const b = s.baseStats;
-  return `${b.hp},${b.atk},${b.def},${b.spa},${b.spd},${b.spe}`;
 }
 
 function extractStats(s: Species): BaseStats {
@@ -76,83 +98,89 @@ function extractStats(s: Species): BaseStats {
   };
 }
 
-interface MegaFormData { name: string; slug: string; baseStats: BaseStats; }
+interface MegaFormData { name: string; slug: string; baseStats: BaseStats; regulation: Regulation; }
 interface PokemonEntry {
   name: string; slug: string; types: string[];
-  baseStats: BaseStats; megaForms?: MegaFormData[];
+  baseStats: BaseStats; regulation: Regulation; megaForms?: MegaFormData[];
 }
 
 // ── main ──────────────────────────────────────────────────────────────────────
 
-const serebiiSlugs = await fetchRegulationSlugs();
-console.log(`Fetched ${serebiiSlugs.length} slugs from Serebii`);
+const entries = new Map<string, PokemonEntry>();
+const pendingMegas: { mega: Species; regulation: Regulation }[] = [];
+const unresolved: string[] = [];
 
-// Merge manual additions (already in dex ID format, skip if Serebii already has them)
-const serebiiDexIds = new Set(serebiiSlugs.map(serebiiToDexId));
-const allDexIds = [
-  ...serebiiSlugs.map(serebiiToDexId),
-  ...MANUAL_ADDITIONS.filter(id => !serebiiDexIds.has(id)),
-];
+for (const regulation of REGULATIONS) {
+  const rows = await fetchRegulationRows(regulation);
+  const manual = (MANUAL_ADDITIONS[regulation] ?? []).map(id => ({ slug: id, dexNum: '', suffix: '' }));
+  console.log(`${regulation}: ${rows.length} rows from Serebii, ${manual.length} manual`);
 
-const entries: PokemonEntry[] = [];
-const missing: string[] = [];
-
-for (const dexId of allDexIds) {
-  const species = Dex.species.get(dexId);
-
-  if (!species.exists) {
-    missing.push(dexId);
-    continue;
+  for (const row of [...rows, ...manual]) {
+    const { species, isMega } = resolveRow(row);
+    if (species.length === 0) {
+      unresolved.push(`${regulation} ${row.slug} (icon ${row.dexNum}${row.suffix && '-' + row.suffix})`);
+      continue;
+    }
+    for (const s of species) {
+      if (isMega) { pendingMegas.push({ mega: s, regulation }); continue; }
+      if (entries.has(s.id)) continue; // already introduced by an earlier regulation
+      entries.set(s.id, {
+        name: s.name,
+        slug: s.id,
+        types: [...s.types],
+        baseStats: extractStats(s),
+        regulation,
+      });
+    }
   }
+}
 
-  // Find mega forms via otherFormes
-  const megaForms: MegaFormData[] = (species.otherFormes ?? [])
-    .filter(f => /mega/i.test(f))
-    .map(formeName => {
-      const mega = Dex.species.get(formeName);
-      if (!mega.exists) return null;
-      return { name: mega.name, slug: mega.id, baseStats: extractStats(mega) };
-    })
-    .filter((f): f is MegaFormData => f !== null);
-
-  entries.push({
-    name: species.name,
-    slug: species.id,
-    types: species.types,
-    baseStats: extractStats(species),
-    ...(megaForms.length > 0 ? { megaForms } : {}),
-  });
-
-  // Add alternate non-mega forms that differ in stats or types (excludes cosmetic variants)
-  const baseTypeKey  = [...species.types].sort().join(',');
-  const baseStatKey  = statKey(species);
-  const processedIds = new Set(allDexIds); // don't re-add something already in the main list
-
-  for (const formeName of (species.otherFormes ?? [])) {
-    if (/mega/i.test(formeName)) continue;
+// Serebii lists only the base species for out-of-battle forms (Rotom-Wash,
+// Lycanroc-Midnight, Gourgeist sizes…). Add those whose stats or types differ.
+// Regional forms are skipped because Serebii lists the legal ones explicitly.
+const REGIONAL = /^(Alola|Galar|Hisui|Paldea)/;
+for (const entry of [...entries.values()]) {
+  const species = Dex.species.get(entry.slug);
+  for (const formeName of species.otherFormes ?? []) {
     const form = Dex.species.get(formeName);
-    if (!form.exists || processedIds.has(form.id)) continue;
-    // Only include if stats or types differ — skips cosmetic-only forms
-    const sameStats = statKey(form) === baseStatKey;
-    const sameTypes = [...form.types].sort().join(',') === baseTypeKey;
+    if (!form.exists || entries.has(form.id)) continue;
+    if (/Mega/.test(form.forme) || REGIONAL.test(form.forme) || /Totem/.test(form.forme)) continue;
+    if (form.battleOnly || form.isNonstandard === 'LGPE') continue;
+    const sameStats = JSON.stringify(form.baseStats) === JSON.stringify(species.baseStats);
+    const sameTypes = [...form.types].sort().join() === [...species.types].sort().join();
     if (sameStats && sameTypes) continue;
-    processedIds.add(form.id);
-    entries.push({
+    entries.set(form.id, {
       name: form.name,
       slug: form.id,
-      types: form.types,
+      types: [...form.types],
       baseStats: extractStats(form),
+      regulation: entry.regulation,
     });
   }
 }
 
-entries.sort((a, b) => a.name.localeCompare(b.name));
-
-if (missing.length > 0) {
-  console.warn(`\nCould not find ${missing.length} slugs in Dex:`);
-  missing.forEach(m => console.warn(' ', m));
+// Attach megas to the form they evolve from (e.g. Floette-Mega ← Floette-Eternal)
+for (const { mega, regulation } of pendingMegas) {
+  const parent = entries.get(Dex.species.get(mega.changesFrom ?? '').id)
+    ?? entries.get(Dex.species.get(mega.baseSpecies).id);
+  if (!parent) { unresolved.push(`${regulation} ${mega.name} (no base Pokemon in the pool)`); continue; }
+  parent.megaForms ??= [];
+  if (parent.megaForms.some(m => m.slug === mega.id)) continue;
+  parent.megaForms.push({ name: mega.name, slug: mega.id, baseStats: extractStats(mega), regulation });
 }
 
-const outPath = join(__dirname, '../src/data/regulationMA.json');
-writeFileSync(outPath, JSON.stringify(entries, null, 2));
-console.log(`\nGenerated ${entries.length} Pokemon (${entries.filter(e => e.megaForms?.length).length} with megas) → ${outPath}`);
+const output = [...entries.values()].sort((a, b) => a.name.localeCompare(b.name));
+
+if (unresolved.length > 0) {
+  console.warn(`\nCould not resolve ${unresolved.length} entries:`);
+  unresolved.forEach(m => console.warn(' ', m));
+}
+
+const outPath = join(__dirname, '../src/data/pokemon.json');
+writeFileSync(outPath, JSON.stringify(output, null, 2) + '\n');
+for (const regulation of REGULATIONS) {
+  const mons = output.filter(e => e.regulation === regulation).length;
+  const megas = output.flatMap(e => e.megaForms ?? []).filter(m => m.regulation === regulation).length;
+  console.log(`${regulation} adds ${mons} Pokemon, ${megas} megas`);
+}
+console.log(`\nGenerated ${output.length} Pokemon → ${outPath}`);

@@ -2,7 +2,8 @@ import { PokemonSearch } from './PokemonSearch';
 import type {
   MyPokemon, OpponentPokemon, Alignment, PokemonData, OpponentMegaForm,
 } from '../lib/types';
-import { calcMySpeed, calcSpeedRange, DEFAULT_MODIFIERS } from '../lib/speedCalc';
+import { calcMySpeed, calcSpeedRange, withOpponentRanges, DEFAULT_MODIFIERS } from '../lib/speedCalc';
+import { ModifiersMenu } from './ModifiersMenu';
 import { OPP_COLORS, MINE_COLOR } from '../lib/colors';
 
 // ── Shared ────────────────────────────────────────────────────────────────────
@@ -27,11 +28,12 @@ function Checkbox({
 // ── My Team ──────────────────────────────────────────────────────────────────
 
 interface MyTeamPanelProps {
+  pokemon: PokemonData[]; // pool for the selected regulation
   team: MyPokemon[];
   onChange: (team: MyPokemon[]) => void;
 }
 
-export function MyTeamPanel({ team, onChange }: MyTeamPanelProps) {
+export function MyTeamPanel({ pokemon, team, onChange }: MyTeamPanelProps) {
   function add(data: PokemonData) {
     if (team.length >= 6) return;
     const statPoints = 0;
@@ -135,23 +137,11 @@ export function MyTeamPanel({ team, onChange }: MyTeamPanelProps) {
             <span className="text-xs tabular-nums w-5 text-right text-slate-500">{p.statPoints}</span>
           </div>
 
-          {/* Item modifiers */}
-          <div className="flex items-center gap-3 mt-2">
-            <label
-              className="flex items-center gap-1.5 cursor-pointer select-none"
-              title="Choice Scarf: ×1.5 speed"
-            >
-              <input
-                type="checkbox"
-                checked={p.modifiers.choiceScarf}
-                onChange={e => patchMod(p.id, { choiceScarf: e.target.checked })}
-                style={{ accentColor: '#f59e0b' }}
-                className="cursor-pointer"
-              />
-              <span className="text-xs font-medium" style={{ color: '#b45309' }}>Scarf</span>
-            </label>
-          </div>
-
+          <ModifiersMenu
+            modifiers={p.modifiers}
+            onChange={changes => patchMod(p.id, changes)}
+            color={MINE_COLOR}
+          />
           {/* Mega section */}
           {p.megaForms.length > 0 && (
             <div className="mt-2 pt-2" style={{ borderTop: '1px dashed #bfdbfe' }}>
@@ -167,7 +157,7 @@ export function MyTeamPanel({ team, onChange }: MyTeamPanelProps) {
       ))}
 
       {team.length < 6 && (
-        <PokemonSearch onSelect={add} placeholder="Add to my team…" />
+        <PokemonSearch pokemon={pokemon} onSelect={add} placeholder="Add to my team…" />
       )}
     </div>
   );
@@ -176,11 +166,12 @@ export function MyTeamPanel({ team, onChange }: MyTeamPanelProps) {
 // ── Opponent ──────────────────────────────────────────────────────────────────
 
 interface OpponentPanelProps {
+  pokemon: PokemonData[]; // pool for the selected regulation
   team: OpponentPokemon[];
   onChange: (team: OpponentPokemon[]) => void;
 }
 
-export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
+export function OpponentPanel({ pokemon, team, onChange }: OpponentPanelProps) {
   function add(data: PokemonData) {
     if (team.length >= 6) return;
     const megaForms: OpponentMegaForm[] = (data.megaForms ?? []).map(m => ({
@@ -189,7 +180,6 @@ export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
       baseStats: m.baseStats,
       effectiveRange: calcSpeedRange(m.baseStats.speed),
       enabled: false,
-      choiceScarf: false,
     }));
     onChange([...team, {
       id: crypto.randomUUID(),
@@ -199,37 +189,25 @@ export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
       constraints: [],
       effectiveRange: calcSpeedRange(data.baseStats.speed),
       enabled: true,
-      choiceScarf: false,
+      modifiers: { ...DEFAULT_MODIFIERS },
       megaForms,
     }]);
   }
 
   function patchOpponent(id: string, changes: Partial<OpponentPokemon>) {
-    onChange(team.map(p => {
-      if (p.id !== id) return p;
-      const u = { ...p, ...changes };
-      // recompute range if scarf changed
-      if ('choiceScarf' in changes) {
-        u.effectiveRange = calcSpeedRange(u.baseStats.speed, u.choiceScarf);
-      }
-      return u;
-    }));
+    onChange(team.map(p => p.id === id ? { ...p, ...changes } : p));
+  }
+
+  function patchMod(id: string, modChanges: Partial<OpponentPokemon['modifiers']>) {
+    onChange(team.map(p => p.id === id
+      ? withOpponentRanges({ ...p, modifiers: { ...p.modifiers, ...modChanges } })
+      : p));
   }
 
   function patchMega(id: string, megaSlug: string, megaChanges: Partial<OpponentMegaForm>) {
     onChange(team.map(p => {
       if (p.id !== id) return p;
-      return {
-        ...p,
-        megaForms: p.megaForms.map(m => {
-          if (m.slug !== megaSlug) return m;
-          const u = { ...m, ...megaChanges };
-          if ('choiceScarf' in megaChanges) {
-            u.effectiveRange = calcSpeedRange(u.baseStats.speed, u.choiceScarf);
-          }
-          return u;
-        }),
-      };
+      return { ...p, megaForms: p.megaForms.map(m => m.slug === megaSlug ? { ...m, ...megaChanges } : m) };
     }));
   }
 
@@ -273,22 +251,7 @@ export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
                   />
                 </div>
                 <div className="text-right">
-                  <div className="flex items-center justify-end gap-2">
-                    <label
-                      className="flex items-center gap-1 cursor-pointer select-none"
-                      title="Choice Scarf: ×1.5 speed"
-                    >
-                      <input
-                        type="checkbox"
-                        checked={p.choiceScarf}
-                        onChange={e => patchOpponent(p.id, { choiceScarf: e.target.checked })}
-                        style={{ accentColor: '#f59e0b' }}
-                        className="cursor-pointer"
-                      />
-                      <span className="text-xs font-medium" style={{ color: '#b45309' }}>Scarf</span>
-                    </label>
-                    <div className="text-sm font-semibold" style={{ color: main }}>{p.name}</div>
-                  </div>
+                  <div className="text-sm font-semibold" style={{ color: main }}>{p.name}</div>
                   <div
                     className="text-xs tabular-nums mt-0.5 leading-relaxed"
                     style={{ color: main, opacity: 0.75 }}
@@ -301,6 +264,11 @@ export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
                   </div>
                 </div>
               </div>
+              <ModifiersMenu
+                modifiers={p.modifiers}
+                onChange={changes => patchMod(p.id, changes)}
+                color={main}
+              />
             </div>
 
             {/* Mega sub-sections */}
@@ -341,7 +309,7 @@ export function OpponentPanel({ team, onChange }: OpponentPanelProps) {
       })}
 
       {team.length < 6 && (
-        <PokemonSearch onSelect={add} placeholder="Add opponent…" />
+        <PokemonSearch pokemon={pokemon} onSelect={add} placeholder="Add opponent…" />
       )}
     </div>
   );

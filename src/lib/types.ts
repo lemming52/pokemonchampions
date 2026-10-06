@@ -1,3 +1,5 @@
+import type { Regulation } from './regulations';
+
 export type Alignment = 'plus' | 'neutral' | 'minus';
 
 export interface BaseStats {
@@ -13,6 +15,7 @@ export interface MegaFormData {
   name: string;
   slug: string;
   baseStats: BaseStats;
+  regulation: Regulation; // first regulation it's usable in
 }
 
 export interface PokemonData {
@@ -20,13 +23,17 @@ export interface PokemonData {
   slug: string;
   types: string[];
   baseStats: BaseStats;
+  regulation: Regulation; // first regulation it's usable in
   megaForms?: MegaFormData[];
 }
+
+export type SpeedAbility =
+  'none' | 'swiftswim' | 'chlorophyll' | 'sandrush' | 'slushrush' | 'surgesurfer' | 'unburden' | 'quickfeet';
 
 export interface SpeedModifiers {
   boostStage: number;   // -6 to +6
   tailwind: boolean;    // ×2
-  abilityMod: number;   // 1.0 default; Swift Swim/Chlorophyll = 2.0
+  ability: SpeedAbility; // see SPEED_ABILITIES
   choiceScarf: boolean; // ×1.5
   ironBall: boolean;    // ×0.5
   paralysis: boolean;   // ×0.5
@@ -67,9 +74,8 @@ export interface OpponentMegaForm {
   slug: string;
   name: string;
   baseStats: BaseStats;
-  effectiveRange: SpeedRange;
+  effectiveRange: SpeedRange; // uses the parent's modifiers, minus items
   enabled: boolean;
-  choiceScarf: boolean;
 }
 
 export interface OpponentPokemon {
@@ -80,11 +86,12 @@ export interface OpponentPokemon {
   constraints: SpeedConstraint[];
   effectiveRange: SpeedRange;
   enabled: boolean;
-  choiceScarf: boolean;
+  modifiers: SpeedModifiers;
   megaForms: OpponentMegaForm[];
 }
 
 export interface Team {
+  regulation?: Regulation; // absent in files saved before regulations were selectable
   myTeam: MyPokemon[];
   opponentTeam: OpponentPokemon[];
 }

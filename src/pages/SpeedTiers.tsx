@@ -1,17 +1,22 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { MyTeamPanel, OpponentPanel } from '../components/TeamPanel';
 import { SpeedChart } from '../components/SpeedChart';
 import type { MyPokemon, OpponentPokemon } from '../lib/types';
 import { saveTeam, loadTeam } from '../lib/teamStorage';
+import { REGULATIONS, CURRENT_REGULATION, type Regulation } from '../lib/regulations';
+import { pokemonForRegulation } from '../lib/pokedex';
 
 export default function SpeedTiers() {
   const [myTeam, setMyTeam] = useState<MyPokemon[]>([]);
   const [opponentTeam, setOpponentTeam] = useState<OpponentPokemon[]>([]);
+  const [regulation, setRegulation] = useState<Regulation>(CURRENT_REGULATION);
+  const pokemon = useMemo(() => pokemonForRegulation(regulation), [regulation]);
 
   async function handleLoad() {
     const team = await loadTeam();
     if (team?.myTeam) setMyTeam(team.myTeam);
     if (team?.opponentTeam) setOpponentTeam(team.opponentTeam);
+    if (team?.regulation && REGULATIONS.includes(team.regulation)) setRegulation(team.regulation);
   }
 
   return (
@@ -21,6 +26,17 @@ export default function SpeedTiers() {
         className="flex justify-end gap-2 px-4 py-2 shrink-0"
         style={{ background: 'white', borderBottom: '1px solid #e2e8f0' }}
       >
+        <label className="flex items-center gap-1.5 mr-auto text-xs" style={{ color: '#64748b' }}>
+          Regulation
+          <select
+            value={regulation}
+            onChange={e => setRegulation(e.target.value as Regulation)}
+            className="rounded px-2 py-1 text-xs outline-none"
+            style={{ border: '1px solid #e2e8f0', color: '#0f172a', background: 'white' }}
+          >
+            {REGULATIONS.map(r => <option key={r} value={r}>{r}</option>)}
+          </select>
+        </label>
         <button
           onClick={handleLoad}
           className="text-xs px-3 py-1 rounded transition-colors hover:bg-slate-100"
@@ -29,7 +45,7 @@ export default function SpeedTiers() {
           Load
         </button>
         <button
-          onClick={() => saveTeam({ myTeam, opponentTeam })}
+          onClick={() => saveTeam({ regulation, myTeam, opponentTeam })}
           className="text-xs px-3 py-1 rounded transition-colors hover:bg-slate-100"
           style={{ border: '1px solid #e2e8f0', color: '#64748b' }}
         >
@@ -44,7 +60,7 @@ export default function SpeedTiers() {
           className="shrink-0 overflow-y-auto p-4"
           style={{ width: 220, borderRight: '1px solid #e2e8f0', background: 'white' }}
         >
-          <MyTeamPanel team={myTeam} onChange={setMyTeam} />
+          <MyTeamPanel pokemon={pokemon} team={myTeam} onChange={setMyTeam} />
         </div>
 
         {/* Chart */}
@@ -57,7 +73,7 @@ export default function SpeedTiers() {
           className="shrink-0 overflow-y-auto p-4"
           style={{ width: 220, borderLeft: '1px solid #e2e8f0', background: 'white' }}
         >
-          <OpponentPanel team={opponentTeam} onChange={setOpponentTeam} />
+          <OpponentPanel pokemon={pokemon} team={opponentTeam} onChange={setOpponentTeam} />
         </div>
       </div>
     </div>

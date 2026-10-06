@@ -14,6 +14,7 @@
       "spDefense": 85,
       "speed": 60
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Abomasnow-Mega",
@@ -25,7 +26,8 @@
           "spAttack": 132,
           "spDefense": 105,
           "speed": 30
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -43,6 +45,7 @@
       "spDefense": 60,
       "speed": 75
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Absol-Mega",
@@ -54,7 +57,8 @@
           "spAttack": 115,
           "spDefense": 60,
           "speed": 115
-        }
+        },
+        "regulation": "M-A"
       },
       {
         "name": "Absol-Mega-Z",
@@ -66,7 +70,8 @@
           "spAttack": 75,
           "spDefense": 60,
           "speed": 151
-        }
+        },
+        "regulation": "M-C"
       }
     ]
   },
@@ -84,23 +89,8 @@
       "spAttack": 50,
       "spDefense": 140,
       "speed": 60
-    }
-  },
-  {
-    "name": "Aegislash-Blade",
-    "slug": "aegislashblade",
-    "types": [
-      "Steel",
-      "Ghost"
-    ],
-    "baseStats": {
-      "hp": 60,
-      "attack": 140,
-      "defense": 50,
-      "spAttack": 140,
-      "spDefense": 50,
-      "speed": 60
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Aerodactyl",
@@ -117,6 +107,7 @@
       "spDefense": 75,
       "speed": 130
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Aerodactyl-Mega",
@@ -128,7 +119,8 @@
           "spAttack": 70,
           "spDefense": 95,
           "speed": 150
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -147,6 +139,7 @@
       "spDefense": 60,
       "speed": 50
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Aggron-Mega",
@@ -158,7 +151,8 @@
           "spAttack": 60,
           "spDefense": 80,
           "speed": 50
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -176,6 +170,7 @@
       "spDefense": 95,
       "speed": 120
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Alakazam-Mega",
@@ -187,7 +182,8 @@
           "spAttack": 175,
           "spDefense": 105,
           "speed": 150
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -204,7 +200,8 @@
       "spAttack": 110,
       "spDefense": 121,
       "speed": 64
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Altaria",
@@ -221,6 +218,7 @@
       "spDefense": 105,
       "speed": 80
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Altaria-Mega",
@@ -232,7 +230,8 @@
           "spAttack": 110,
           "spDefense": 105,
           "speed": 80
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -250,6 +249,7 @@
       "spDefense": 90,
       "speed": 55
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Ampharos-Mega",
@@ -261,9 +261,27 @@
           "spAttack": 165,
           "spDefense": 110,
           "speed": 45
-        }
+        },
+        "regulation": "M-A"
       }
     ]
+  },
+  {
+    "name": "Annihilape",
+    "slug": "annihilape",
+    "types": [
+      "Fighting",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "attack": 115,
+      "defense": 80,
+      "spAttack": 50,
+      "spDefense": 90,
+      "speed": 90
+    },
+    "regulation": "M-B"
   },
   {
     "name": "Appletun",
@@ -279,7 +297,8 @@
       "spAttack": 100,
       "spDefense": 80,
       "speed": 30
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Araquanid",
@@ -295,7 +314,8 @@
       "spAttack": 50,
       "spDefense": 132,
       "speed": 42
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Arbok",
@@ -310,7 +330,25 @@
       "spAttack": 65,
       "spDefense": 79,
       "speed": 80
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Arboliva",
+    "slug": "arboliva",
+    "types": [
+      "Grass",
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "attack": 69,
+      "defense": 90,
+      "spAttack": 125,
+      "spDefense": 109,
+      "speed": 39
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Arcanine",
@@ -325,7 +363,8 @@
       "spAttack": 100,
       "spDefense": 80,
       "speed": 95
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Arcanine-Hisui",
@@ -341,7 +380,8 @@
       "spAttack": 95,
       "spDefense": 80,
       "speed": 90
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Archaludon",
@@ -357,7 +397,8 @@
       "spAttack": 125,
       "spDefense": 65,
       "speed": 85
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Ariados",
@@ -373,7 +414,8 @@
       "spAttack": 60,
       "spDefense": 70,
       "speed": 40
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Armarouge",
@@ -389,7 +431,8 @@
       "spAttack": 125,
       "spDefense": 80,
       "speed": 75
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Aromatisse",
@@ -404,7 +447,8 @@
       "spAttack": 99,
       "spDefense": 89,
       "speed": 29
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Audino",
@@ -420,6 +464,7 @@
       "spDefense": 86,
       "speed": 50
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Audino-Mega",
@@ -431,7 +476,8 @@
           "spAttack": 80,
           "spDefense": 126,
           "speed": 50
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -449,7 +495,8 @@
       "spAttack": 99,
       "spDefense": 92,
       "speed": 58
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Avalugg",
@@ -464,7 +511,8 @@
       "spAttack": 44,
       "spDefense": 46,
       "speed": 28
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Avalugg-Hisui",
@@ -480,7 +528,8 @@
       "spAttack": 34,
       "spDefense": 36,
       "speed": 38
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Azumarill",
@@ -496,7 +545,8 @@
       "spAttack": 60,
       "spDefense": 80,
       "speed": 50
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Banette",
@@ -512,6 +562,7 @@
       "spDefense": 63,
       "speed": 65
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Banette-Mega",
@@ -523,7 +574,40 @@
           "spAttack": 93,
           "spDefense": 83,
           "speed": 75
-        }
+        },
+        "regulation": "M-A"
+      }
+    ]
+  },
+  {
+    "name": "Barbaracle",
+    "slug": "barbaracle",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "attack": 105,
+      "defense": 115,
+      "spAttack": 54,
+      "spDefense": 86,
+      "speed": 68
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Barbaracle-Mega",
+        "slug": "barbaraclemega",
+        "baseStats": {
+          "hp": 72,
+          "attack": 140,
+          "defense": 130,
+          "spAttack": 64,
+          "spDefense": 106,
+          "speed": 88
+        },
+        "regulation": "M-B"
       }
     ]
   },
@@ -541,7 +625,8 @@
       "spAttack": 80,
       "spDefense": 75,
       "speed": 78
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Basculegion-F",
@@ -557,7 +642,8 @@
       "spAttack": 100,
       "spDefense": 75,
       "speed": 78
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Bastiodon",
@@ -573,7 +659,40 @@
       "spAttack": 47,
       "spDefense": 138,
       "speed": 30
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Baxcalibur",
+    "slug": "baxcalibur",
+    "types": [
+      "Dragon",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 115,
+      "attack": 145,
+      "defense": 92,
+      "spAttack": 75,
+      "spDefense": 86,
+      "speed": 87
+    },
+    "regulation": "M-C",
+    "megaForms": [
+      {
+        "name": "Baxcalibur-Mega",
+        "slug": "baxcaliburmega",
+        "baseStats": {
+          "hp": 115,
+          "attack": 175,
+          "defense": 117,
+          "spAttack": 105,
+          "spDefense": 101,
+          "speed": 87
+        },
+        "regulation": "M-C"
+      }
+    ]
   },
   {
     "name": "Beartic",
@@ -588,7 +707,8 @@
       "spAttack": 70,
       "spDefense": 80,
       "speed": 50
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Beedrill",
@@ -605,6 +725,7 @@
       "spDefense": 80,
       "speed": 75
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Beedrill-Mega",
@@ -616,7 +737,8 @@
           "spAttack": 15,
           "spDefense": 80,
           "speed": 145
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -633,7 +755,8 @@
       "spAttack": 103,
       "spDefense": 83,
       "speed": 45
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Blastoise",
@@ -649,6 +772,7 @@
       "spDefense": 105,
       "speed": 78
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Blastoise-Mega",
@@ -660,7 +784,40 @@
           "spAttack": 135,
           "spDefense": 115,
           "speed": 78
-        }
+        },
+        "regulation": "M-A"
+      }
+    ]
+  },
+  {
+    "name": "Blaziken",
+    "slug": "blaziken",
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 70,
+      "spAttack": 110,
+      "spDefense": 70,
+      "speed": 80
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Blaziken-Mega",
+        "slug": "blazikenmega",
+        "baseStats": {
+          "hp": 80,
+          "attack": 160,
+          "defense": 80,
+          "spAttack": 130,
+          "spDefense": 80,
+          "speed": 100
+        },
+        "regulation": "M-B"
       }
     ]
   },
@@ -679,6 +836,7 @@
       "spDefense": 75,
       "speed": 40
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Camerupt-Mega",
@@ -690,7 +848,8 @@
           "spAttack": 145,
           "spDefense": 105,
           "speed": 20
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -707,52 +866,8 @@
       "spAttack": 70,
       "spDefense": 70,
       "speed": 70
-    }
-  },
-  {
-    "name": "Castform-Rainy",
-    "slug": "castformrainy",
-    "types": [
-      "Water"
-    ],
-    "baseStats": {
-      "hp": 70,
-      "attack": 70,
-      "defense": 70,
-      "spAttack": 70,
-      "spDefense": 70,
-      "speed": 70
-    }
-  },
-  {
-    "name": "Castform-Snowy",
-    "slug": "castformsnowy",
-    "types": [
-      "Ice"
-    ],
-    "baseStats": {
-      "hp": 70,
-      "attack": 70,
-      "defense": 70,
-      "spAttack": 70,
-      "spDefense": 70,
-      "speed": 70
-    }
-  },
-  {
-    "name": "Castform-Sunny",
-    "slug": "castformsunny",
-    "types": [
-      "Fire"
-    ],
-    "baseStats": {
-      "hp": 70,
-      "attack": 70,
-      "defense": 70,
-      "spAttack": 70,
-      "spDefense": 70,
-      "speed": 70
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Ceruledge",
@@ -768,7 +883,8 @@
       "spAttack": 60,
       "spDefense": 100,
       "speed": 85
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Chandelure",
@@ -785,6 +901,7 @@
       "spDefense": 90,
       "speed": 80
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Chandelure-Mega",
@@ -796,7 +913,8 @@
           "spAttack": 175,
           "spDefense": 110,
           "speed": 90
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -815,6 +933,7 @@
       "spDefense": 85,
       "speed": 100
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Charizard-Mega-X",
@@ -826,7 +945,8 @@
           "spAttack": 130,
           "spDefense": 85,
           "speed": 100
-        }
+        },
+        "regulation": "M-A"
       },
       {
         "name": "Charizard-Mega-Y",
@@ -838,7 +958,8 @@
           "spAttack": 159,
           "spDefense": 115,
           "speed": 100
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -857,6 +978,7 @@
       "spDefense": 75,
       "speed": 64
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Chesnaught-Mega",
@@ -868,7 +990,8 @@
           "spAttack": 74,
           "spDefense": 115,
           "speed": 44
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -886,6 +1009,7 @@
       "spDefense": 90,
       "speed": 65
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Chimecho-Mega",
@@ -897,9 +1021,26 @@
           "spAttack": 135,
           "spDefense": 120,
           "speed": 65
-        }
+        },
+        "regulation": "M-A"
       }
     ]
+  },
+  {
+    "name": "Cinderace",
+    "slug": "cinderace",
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 116,
+      "defense": 75,
+      "spAttack": 65,
+      "spDefense": 75,
+      "speed": 119
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Clawitzer",
@@ -914,7 +1055,8 @@
       "spAttack": 120,
       "spDefense": 89,
       "speed": 59
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Clefable",
@@ -930,6 +1072,7 @@
       "spDefense": 90,
       "speed": 60
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Clefable-Mega",
@@ -941,7 +1084,8 @@
           "spAttack": 135,
           "spDefense": 110,
           "speed": 70
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -958,7 +1102,8 @@
       "spAttack": 95,
       "spDefense": 105,
       "speed": 30
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Conkeldurr",
@@ -973,7 +1118,8 @@
       "spAttack": 55,
       "spDefense": 65,
       "speed": 45
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Corviknight",
@@ -989,7 +1135,8 @@
       "spAttack": 53,
       "spDefense": 85,
       "speed": 67
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Crabominable",
@@ -1006,6 +1153,7 @@
       "spDefense": 67,
       "speed": 43
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Crabominable-Mega",
@@ -1017,7 +1165,8 @@
           "spAttack": 62,
           "spDefense": 107,
           "speed": 33
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1035,7 +1184,8 @@
       "spAttack": 100,
       "spDefense": 100,
       "speed": 70
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Decidueye-Hisui",
@@ -1051,7 +1201,8 @@
       "spAttack": 95,
       "spDefense": 95,
       "speed": 60
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Dedenne",
@@ -1067,7 +1218,8 @@
       "spAttack": 81,
       "spDefense": 67,
       "speed": 101
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Delphox",
@@ -1084,6 +1236,7 @@
       "spDefense": 100,
       "speed": 104
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Delphox-Mega",
@@ -1095,7 +1248,8 @@
           "spAttack": 159,
           "spDefense": 125,
           "speed": 134
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1113,7 +1267,8 @@
       "spAttack": 50,
       "spDefense": 77,
       "speed": 78
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Ditto",
@@ -1128,7 +1283,40 @@
       "spAttack": 48,
       "spDefense": 48,
       "speed": 48
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Dragalge",
+    "slug": "dragalge",
+    "types": [
+      "Poison",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 90,
+      "spAttack": 97,
+      "spDefense": 123,
+      "speed": 44
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Dragalge-Mega",
+        "slug": "dragalgemega",
+        "baseStats": {
+          "hp": 65,
+          "attack": 85,
+          "defense": 105,
+          "spAttack": 132,
+          "spDefense": 163,
+          "speed": 44
+        },
+        "regulation": "M-B"
+      }
+    ]
   },
   {
     "name": "Dragapult",
@@ -1144,7 +1332,8 @@
       "spAttack": 100,
       "spDefense": 75,
       "speed": 142
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Dragonite",
@@ -1161,6 +1350,7 @@
       "spDefense": 100,
       "speed": 80
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Dragonite-Mega",
@@ -1172,7 +1362,8 @@
           "spAttack": 145,
           "spDefense": 125,
           "speed": 100
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1191,6 +1382,7 @@
       "spDefense": 91,
       "speed": 36
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Drampa-Mega",
@@ -1202,7 +1394,39 @@
           "spAttack": 160,
           "spDefense": 116,
           "speed": 36
-        }
+        },
+        "regulation": "M-A"
+      }
+    ]
+  },
+  {
+    "name": "Eelektross",
+    "slug": "eelektross",
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 115,
+      "defense": 80,
+      "spAttack": 105,
+      "spDefense": 80,
+      "speed": 50
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Eelektross-Mega",
+        "slug": "eelektrossmega",
+        "baseStats": {
+          "hp": 85,
+          "attack": 145,
+          "defense": 80,
+          "spAttack": 135,
+          "spDefense": 90,
+          "speed": 80
+        },
+        "regulation": "M-B"
       }
     ]
   },
@@ -1221,6 +1445,7 @@
       "spDefense": 65,
       "speed": 65
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Emboar-Mega",
@@ -1232,7 +1457,8 @@
           "spAttack": 110,
           "spDefense": 110,
           "speed": 75
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1250,7 +1476,8 @@
       "spAttack": 75,
       "spDefense": 60,
       "speed": 103
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Empoleon",
@@ -1266,7 +1493,8 @@
       "spAttack": 111,
       "spDefense": 101,
       "speed": 60
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Espathra",
@@ -1281,7 +1509,8 @@
       "spAttack": 101,
       "spDefense": 60,
       "speed": 105
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Espeon",
@@ -1296,7 +1525,8 @@
       "spAttack": 130,
       "spDefense": 95,
       "speed": 110
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Excadrill",
@@ -1313,6 +1543,7 @@
       "spDefense": 65,
       "speed": 88
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Excadrill-Mega",
@@ -1324,9 +1555,58 @@
           "spAttack": 65,
           "spDefense": 65,
           "speed": 103
-        }
+        },
+        "regulation": "M-A"
       }
     ]
+  },
+  {
+    "name": "Falinks",
+    "slug": "falinks",
+    "types": [
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 100,
+      "defense": 100,
+      "spAttack": 70,
+      "spDefense": 60,
+      "speed": 75
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Falinks-Mega",
+        "slug": "falinksmega",
+        "baseStats": {
+          "hp": 65,
+          "attack": 135,
+          "defense": 135,
+          "spAttack": 70,
+          "spDefense": 65,
+          "speed": 100
+        },
+        "regulation": "M-B"
+      }
+    ]
+  },
+  {
+    "name": "Farfetch’d",
+    "slug": "farfetchd",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 52,
+      "attack": 90,
+      "defense": 55,
+      "spAttack": 58,
+      "spDefense": 62,
+      "speed": 60
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Farigiraf",
@@ -1342,7 +1622,8 @@
       "spAttack": 110,
       "spDefense": 70,
       "speed": 60
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Feraligatr",
@@ -1358,6 +1639,7 @@
       "spDefense": 83,
       "speed": 78
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Feraligatr-Mega",
@@ -1369,7 +1651,8 @@
           "spAttack": 89,
           "spDefense": 93,
           "speed": 78
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1387,7 +1670,8 @@
       "spAttack": 95,
       "spDefense": 60,
       "speed": 70
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Flareon",
@@ -1402,36 +1686,8 @@
       "spAttack": 95,
       "spDefense": 110,
       "speed": 65
-    }
-  },
-  {
-    "name": "Floette",
-    "slug": "floette",
-    "types": [
-      "Fairy"
-    ],
-    "baseStats": {
-      "hp": 54,
-      "attack": 45,
-      "defense": 47,
-      "spAttack": 75,
-      "spDefense": 98,
-      "speed": 52
     },
-    "megaForms": [
-      {
-        "name": "Floette-Mega",
-        "slug": "floettemega",
-        "baseStats": {
-          "hp": 74,
-          "attack": 85,
-          "defense": 87,
-          "spAttack": 155,
-          "spDefense": 148,
-          "speed": 102
-        }
-      }
-    ]
+    "regulation": "M-A"
   },
   {
     "name": "Floette-Eternal",
@@ -1446,7 +1702,23 @@
       "spAttack": 125,
       "spDefense": 128,
       "speed": 92
-    }
+    },
+    "regulation": "M-A",
+    "megaForms": [
+      {
+        "name": "Floette-Mega",
+        "slug": "floettemega",
+        "baseStats": {
+          "hp": 74,
+          "attack": 85,
+          "defense": 87,
+          "spAttack": 155,
+          "spDefense": 148,
+          "speed": 102
+        },
+        "regulation": "M-A"
+      }
+    ]
   },
   {
     "name": "Florges",
@@ -1461,7 +1733,8 @@
       "spAttack": 112,
       "spDefense": 154,
       "speed": 75
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Forretress",
@@ -1477,7 +1750,8 @@
       "spAttack": 60,
       "spDefense": 60,
       "speed": 40
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Froslass",
@@ -1494,6 +1768,7 @@
       "spDefense": 70,
       "speed": 110
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Froslass-Mega",
@@ -1505,7 +1780,8 @@
           "spAttack": 140,
           "spDefense": 100,
           "speed": 120
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1522,7 +1798,8 @@
       "spAttack": 65,
       "spDefense": 90,
       "speed": 102
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Gallade",
@@ -1539,6 +1816,7 @@
       "spDefense": 115,
       "speed": 80
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Gallade-Mega",
@@ -1550,7 +1828,8 @@
           "spAttack": 65,
           "spDefense": 115,
           "speed": 110
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1567,7 +1846,8 @@
       "spAttack": 60,
       "spDefense": 82,
       "speed": 75
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Garchomp",
@@ -1584,6 +1864,7 @@
       "spDefense": 85,
       "speed": 102
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Garchomp-Mega",
@@ -1595,7 +1876,8 @@
           "spAttack": 120,
           "spDefense": 95,
           "speed": 92
-        }
+        },
+        "regulation": "M-A"
       },
       {
         "name": "Garchomp-Mega-Z",
@@ -1607,7 +1889,8 @@
           "spAttack": 141,
           "spDefense": 85,
           "speed": 151
-        }
+        },
+        "regulation": "M-C"
       }
     ]
   },
@@ -1626,6 +1909,7 @@
       "spDefense": 115,
       "speed": 80
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Gardevoir-Mega",
@@ -1637,7 +1921,8 @@
           "spAttack": 165,
           "spDefense": 135,
           "speed": 100
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1654,7 +1939,8 @@
       "spAttack": 45,
       "spDefense": 90,
       "speed": 35
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Gengar",
@@ -1671,6 +1957,7 @@
       "spDefense": 75,
       "speed": 110
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Gengar-Mega",
@@ -1682,9 +1969,27 @@
           "spAttack": 170,
           "spDefense": 95,
           "speed": 130
-        }
+        },
+        "regulation": "M-A"
       }
     ]
+  },
+  {
+    "name": "Gholdengo",
+    "slug": "gholdengo",
+    "types": [
+      "Steel",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 87,
+      "attack": 60,
+      "defense": 95,
+      "spAttack": 133,
+      "spDefense": 91,
+      "speed": 84
+    },
+    "regulation": "M-B"
   },
   {
     "name": "Glaceon",
@@ -1699,7 +2004,8 @@
       "spAttack": 130,
       "spDefense": 95,
       "speed": 65
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Glalie",
@@ -1715,6 +2021,7 @@
       "spDefense": 80,
       "speed": 80
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Glalie-Mega",
@@ -1726,7 +2033,8 @@
           "spAttack": 120,
           "spDefense": 80,
           "speed": 100
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1745,6 +2053,7 @@
       "spDefense": 81,
       "speed": 86
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Glimmora-Mega",
@@ -1756,7 +2065,8 @@
           "spAttack": 150,
           "spDefense": 96,
           "speed": 101
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1774,7 +2084,56 @@
       "spAttack": 45,
       "spDefense": 75,
       "speed": 95
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Gogoat",
+    "slug": "gogoat",
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 123,
+      "attack": 100,
+      "defense": 62,
+      "spAttack": 97,
+      "spDefense": 81,
+      "speed": 68
+    },
+    "regulation": "M-C"
+  },
+  {
+    "name": "Golisopod",
+    "slug": "golisopod",
+    "types": [
+      "Bug",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 125,
+      "defense": 140,
+      "spAttack": 60,
+      "spDefense": 90,
+      "speed": 40
+    },
+    "regulation": "M-C",
+    "megaForms": [
+      {
+        "name": "Golisopod-Mega",
+        "slug": "golisopodmega",
+        "baseStats": {
+          "hp": 75,
+          "attack": 150,
+          "defense": 175,
+          "spAttack": 70,
+          "spDefense": 120,
+          "speed": 40
+        },
+        "regulation": "M-C"
+      }
+    ]
   },
   {
     "name": "Golurk",
@@ -1791,6 +2150,7 @@
       "spDefense": 80,
       "speed": 55
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Golurk-Mega",
@@ -1802,7 +2162,8 @@
           "spAttack": 70,
           "spDefense": 105,
           "speed": 55
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1819,7 +2180,8 @@
       "spAttack": 110,
       "spDefense": 150,
       "speed": 80
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Goodra-Hisui",
@@ -1835,7 +2197,8 @@
       "spAttack": 110,
       "spDefense": 150,
       "speed": 60
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Gourgeist",
@@ -1851,7 +2214,8 @@
       "spAttack": 58,
       "spDefense": 75,
       "speed": 84
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Gourgeist-Large",
@@ -1867,7 +2231,8 @@
       "spAttack": 58,
       "spDefense": 75,
       "speed": 69
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Gourgeist-Small",
@@ -1883,7 +2248,8 @@
       "spAttack": 58,
       "spDefense": 75,
       "speed": 99
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Gourgeist-Super",
@@ -1899,7 +2265,24 @@
       "spAttack": 58,
       "spDefense": 75,
       "speed": 54
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Grapploct",
+    "slug": "grapploct",
+    "types": [
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 118,
+      "defense": 90,
+      "spAttack": 70,
+      "spDefense": 80,
+      "speed": 42
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Greninja",
@@ -1916,6 +2299,7 @@
       "spDefense": 71,
       "speed": 122
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Greninja-Mega",
@@ -1927,25 +2311,27 @@
           "spAttack": 133,
           "spDefense": 81,
           "speed": 142
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
   {
-    "name": "Greninja-Ash",
-    "slug": "greninjaash",
+    "name": "Grimmsnarl",
+    "slug": "grimmsnarl",
     "types": [
-      "Water",
-      "Dark"
+      "Dark",
+      "Fairy"
     ],
     "baseStats": {
-      "hp": 72,
-      "attack": 145,
-      "defense": 67,
-      "spAttack": 153,
-      "spDefense": 71,
-      "speed": 132
-    }
+      "hp": 95,
+      "attack": 120,
+      "defense": 65,
+      "spAttack": 95,
+      "spDefense": 75,
+      "speed": 60
+    },
+    "regulation": "M-B"
   },
   {
     "name": "Gyarados",
@@ -1962,6 +2348,7 @@
       "spDefense": 100,
       "speed": 81
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Gyarados-Mega",
@@ -1973,7 +2360,8 @@
           "spAttack": 70,
           "spDefense": 130,
           "speed": 81
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -1991,7 +2379,8 @@
       "spAttack": 136,
       "spDefense": 103,
       "speed": 29
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Hawlucha",
@@ -2008,6 +2397,7 @@
       "spDefense": 63,
       "speed": 118
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Hawlucha-Mega",
@@ -2019,7 +2409,8 @@
           "spAttack": 74,
           "spDefense": 93,
           "speed": 118
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -2037,7 +2428,8 @@
       "spAttack": 109,
       "spDefense": 94,
       "speed": 109
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Heracross",
@@ -2054,6 +2446,7 @@
       "spDefense": 95,
       "speed": 85
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Heracross-Mega",
@@ -2065,7 +2458,8 @@
           "spAttack": 40,
           "spDefense": 105,
           "speed": 75
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -2082,7 +2476,8 @@
       "spAttack": 68,
       "spDefense": 72,
       "speed": 47
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Houndoom",
@@ -2099,6 +2494,7 @@
       "spDefense": 80,
       "speed": 95
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Houndoom-Mega",
@@ -2110,9 +2506,26 @@
           "spAttack": 140,
           "spDefense": 90,
           "speed": 115
-        }
+        },
+        "regulation": "M-A"
       }
     ]
+  },
+  {
+    "name": "Houndstone",
+    "slug": "houndstone",
+    "types": [
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "attack": 101,
+      "defense": 100,
+      "spAttack": 50,
+      "spDefense": 97,
+      "speed": 68
+    },
+    "regulation": "M-B"
   },
   {
     "name": "Hydrapple",
@@ -2128,7 +2541,8 @@
       "spAttack": 120,
       "spDefense": 80,
       "speed": 44
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Hydreigon",
@@ -2144,7 +2558,8 @@
       "spAttack": 125,
       "spDefense": 90,
       "speed": 98
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Incineroar",
@@ -2160,7 +2575,42 @@
       "spAttack": 80,
       "spDefense": 90,
       "speed": 60
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Indeedee",
+    "slug": "indeedee",
+    "types": [
+      "Psychic",
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 55,
+      "spAttack": 105,
+      "spDefense": 95,
+      "speed": 95
+    },
+    "regulation": "M-C"
+  },
+  {
+    "name": "Indeedee-F",
+    "slug": "indeedeef",
+    "types": [
+      "Psychic",
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 55,
+      "defense": 65,
+      "spAttack": 95,
+      "spDefense": 105,
+      "speed": 85
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Infernape",
@@ -2176,7 +2626,24 @@
       "spAttack": 104,
       "spDefense": 71,
       "speed": 108
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Inteleon",
+    "slug": "inteleon",
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 65,
+      "spAttack": 125,
+      "spDefense": 65,
+      "speed": 120
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Jolteon",
@@ -2191,7 +2658,8 @@
       "spAttack": 110,
       "spDefense": 95,
       "speed": 130
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Kangaskhan",
@@ -2207,6 +2675,7 @@
       "spDefense": 80,
       "speed": 90
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Kangaskhan-Mega",
@@ -2218,7 +2687,8 @@
           "spAttack": 60,
           "spDefense": 100,
           "speed": 100
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -2236,7 +2706,8 @@
       "spAttack": 60,
       "spDefense": 85,
       "speed": 50
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Kleavor",
@@ -2252,7 +2723,8 @@
       "spAttack": 45,
       "spDefense": 70,
       "speed": 85
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Klefki",
@@ -2268,7 +2740,8 @@
       "spAttack": 80,
       "spDefense": 87,
       "speed": 75
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Kommo-o",
@@ -2284,7 +2757,8 @@
       "spAttack": 100,
       "spDefense": 105,
       "speed": 85
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Krookodile",
@@ -2300,7 +2774,8 @@
       "spAttack": 65,
       "spDefense": 70,
       "speed": 92
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Leafeon",
@@ -2315,7 +2790,8 @@
       "spAttack": 60,
       "spDefense": 65,
       "speed": 95
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Liepard",
@@ -2330,7 +2806,8 @@
       "spAttack": 88,
       "spDefense": 50,
       "speed": 106
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Lopunny",
@@ -2346,6 +2823,7 @@
       "spDefense": 96,
       "speed": 105
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Lopunny-Mega",
@@ -2357,7 +2835,8 @@
           "spAttack": 54,
           "spDefense": 96,
           "speed": 135
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -2376,6 +2855,7 @@
       "spDefense": 70,
       "speed": 90
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Lucario-Mega",
@@ -2387,7 +2867,8 @@
           "spAttack": 140,
           "spDefense": 70,
           "speed": 112
-        }
+        },
+        "regulation": "M-A"
       },
       {
         "name": "Lucario-Mega-Z",
@@ -2399,7 +2880,8 @@
           "spAttack": 164,
           "spDefense": 70,
           "speed": 151
-        }
+        },
+        "regulation": "M-C"
       }
     ]
   },
@@ -2416,7 +2898,8 @@
       "spAttack": 95,
       "spDefense": 79,
       "speed": 70
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Lycanroc",
@@ -2431,7 +2914,8 @@
       "spAttack": 55,
       "spDefense": 65,
       "speed": 112
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Lycanroc-Dusk",
@@ -2446,7 +2930,8 @@
       "spAttack": 55,
       "spDefense": 65,
       "speed": 110
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Lycanroc-Midnight",
@@ -2461,7 +2946,24 @@
       "spAttack": 55,
       "spDefense": 75,
       "speed": 82
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Mabosstiff",
+    "slug": "mabosstiff",
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 90,
+      "spAttack": 60,
+      "spDefense": 70,
+      "speed": 85
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Machamp",
@@ -2476,7 +2978,40 @@
       "spAttack": 65,
       "spDefense": 85,
       "speed": 55
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Malamar",
+    "slug": "malamar",
+    "types": [
+      "Dark",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 86,
+      "attack": 92,
+      "defense": 88,
+      "spAttack": 68,
+      "spDefense": 75,
+      "speed": 73
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Malamar-Mega",
+        "slug": "malamarmega",
+        "baseStats": {
+          "hp": 86,
+          "attack": 102,
+          "defense": 88,
+          "spAttack": 98,
+          "spDefense": 120,
+          "speed": 88
+        },
+        "regulation": "M-B"
+      }
+    ]
   },
   {
     "name": "Mamoswine",
@@ -2492,7 +3027,8 @@
       "spAttack": 70,
       "spDefense": 60,
       "speed": 80
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Manectric",
@@ -2508,6 +3044,7 @@
       "spDefense": 60,
       "speed": 105
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Manectric-Mega",
@@ -2519,7 +3056,8 @@
           "spAttack": 135,
           "spDefense": 80,
           "speed": 135
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -2536,7 +3074,40 @@
       "spAttack": 65,
       "spDefense": 75,
       "speed": 111
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Mawile",
+    "slug": "mawile",
+    "types": [
+      "Steel",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "attack": 85,
+      "defense": 85,
+      "spAttack": 55,
+      "spDefense": 55,
+      "speed": 50
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Mawile-Mega",
+        "slug": "mawilemega",
+        "baseStats": {
+          "hp": 50,
+          "attack": 105,
+          "defense": 125,
+          "spAttack": 55,
+          "spDefense": 95,
+          "speed": 50
+        },
+        "regulation": "M-B"
+      }
+    ]
   },
   {
     "name": "Medicham",
@@ -2553,6 +3124,7 @@
       "spDefense": 75,
       "speed": 80
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Medicham-Mega",
@@ -2564,7 +3136,8 @@
           "spAttack": 80,
           "spDefense": 85,
           "speed": 100
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -2582,6 +3155,7 @@
       "spDefense": 100,
       "speed": 80
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Meganium-Mega",
@@ -2593,7 +3167,8 @@
           "spAttack": 143,
           "spDefense": 115,
           "speed": 80
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -2611,7 +3186,8 @@
       "spAttack": 81,
       "spDefense": 70,
       "speed": 123
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Meowstic",
@@ -2627,6 +3203,7 @@
       "spDefense": 81,
       "speed": 104
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Meowstic-M-Mega",
@@ -2638,7 +3215,8 @@
           "spAttack": 143,
           "spDefense": 101,
           "speed": 124
-        }
+        },
+        "regulation": "M-A"
       },
       {
         "name": "Meowstic-F-Mega",
@@ -2650,7 +3228,40 @@
           "spAttack": 143,
           "spDefense": 101,
           "speed": 124
-        }
+        },
+        "regulation": "M-A"
+      }
+    ]
+  },
+  {
+    "name": "Metagross",
+    "slug": "metagross",
+    "types": [
+      "Steel",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 135,
+      "defense": 130,
+      "spAttack": 95,
+      "spDefense": 90,
+      "speed": 70
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Metagross-Mega",
+        "slug": "metagrossmega",
+        "baseStats": {
+          "hp": 80,
+          "attack": 145,
+          "defense": 150,
+          "spAttack": 105,
+          "spDefense": 110,
+          "speed": 110
+        },
+        "regulation": "M-B"
       }
     ]
   },
@@ -2667,7 +3278,8 @@
       "spAttack": 100,
       "spDefense": 125,
       "speed": 81
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Mimikyu",
@@ -2683,7 +3295,8 @@
       "spAttack": 50,
       "spDefense": 105,
       "speed": 96
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Morpeko",
@@ -2699,7 +3312,42 @@
       "spAttack": 70,
       "spDefense": 58,
       "speed": 97
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Mr. Mime",
+    "slug": "mrmime",
+    "types": [
+      "Psychic",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 65,
+      "spAttack": 100,
+      "spDefense": 120,
+      "speed": 90
+    },
+    "regulation": "M-C"
+  },
+  {
+    "name": "Mr. Rime",
+    "slug": "mrrime",
+    "types": [
+      "Ice",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 85,
+      "defense": 75,
+      "spAttack": 110,
+      "spDefense": 100,
+      "speed": 70
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Mudsdale",
@@ -2714,7 +3362,24 @@
       "spAttack": 55,
       "spDefense": 85,
       "speed": 35
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Musharna",
+    "slug": "musharna",
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 116,
+      "attack": 55,
+      "defense": 85,
+      "spAttack": 107,
+      "spDefense": 95,
+      "speed": 29
+    },
+    "regulation": "M-B"
   },
   {
     "name": "Ninetales",
@@ -2729,7 +3394,8 @@
       "spAttack": 81,
       "spDefense": 100,
       "speed": 100
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Ninetales-Alola",
@@ -2745,7 +3411,8 @@
       "spAttack": 81,
       "spDefense": 100,
       "speed": 109
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Noivern",
@@ -2761,7 +3428,8 @@
       "spAttack": 97,
       "spDefense": 80,
       "speed": 123
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Oranguru",
@@ -2777,7 +3445,8 @@
       "spAttack": 90,
       "spDefense": 110,
       "speed": 60
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Orthworm",
@@ -2792,7 +3461,25 @@
       "spAttack": 60,
       "spDefense": 55,
       "speed": 65
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Overqwil",
+    "slug": "overqwil",
+    "types": [
+      "Dark",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 115,
+      "defense": 95,
+      "spAttack": 65,
+      "spDefense": 65,
+      "speed": 85
+    },
+    "regulation": "M-B"
   },
   {
     "name": "Palafin",
@@ -2807,22 +3494,8 @@
       "spAttack": 53,
       "spDefense": 62,
       "speed": 100
-    }
-  },
-  {
-    "name": "Palafin-Hero",
-    "slug": "palafinhero",
-    "types": [
-      "Water"
-    ],
-    "baseStats": {
-      "hp": 100,
-      "attack": 160,
-      "defense": 97,
-      "spAttack": 106,
-      "spDefense": 87,
-      "speed": 100
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Pangoro",
@@ -2838,7 +3511,8 @@
       "spAttack": 69,
       "spDefense": 71,
       "speed": 58
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Passimian",
@@ -2853,22 +3527,25 @@
       "spAttack": 40,
       "spDefense": 60,
       "speed": 80
-    }
+    },
+    "regulation": "M-A"
   },
   {
-    "name": "Patrat",
-    "slug": "patrat",
+    "name": "Pawmot",
+    "slug": "pawmot",
     "types": [
-      "Normal"
+      "Electric",
+      "Fighting"
     ],
     "baseStats": {
-      "hp": 45,
-      "attack": 55,
-      "defense": 39,
-      "spAttack": 35,
-      "spDefense": 39,
-      "speed": 42
-    }
+      "hp": 70,
+      "attack": 115,
+      "defense": 70,
+      "spAttack": 70,
+      "spDefense": 60,
+      "speed": 105
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Pelipper",
@@ -2884,7 +3561,56 @@
       "spAttack": 95,
       "spDefense": 70,
       "speed": 65
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Perrserker",
+    "slug": "perrserker",
+    "types": [
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 100,
+      "spAttack": 50,
+      "spDefense": 60,
+      "speed": 50
+    },
+    "regulation": "M-C"
+  },
+  {
+    "name": "Persian",
+    "slug": "persian",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 70,
+      "defense": 60,
+      "spAttack": 65,
+      "spDefense": 65,
+      "speed": 115
+    },
+    "regulation": "M-C"
+  },
+  {
+    "name": "Persian-Alola",
+    "slug": "persianalola",
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 60,
+      "spAttack": 75,
+      "spDefense": 65,
+      "speed": 115
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Pidgeot",
@@ -2901,6 +3627,7 @@
       "spDefense": 70,
       "speed": 101
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Pidgeot-Mega",
@@ -2912,7 +3639,8 @@
           "spAttack": 135,
           "spDefense": 80,
           "speed": 121
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -2929,22 +3657,24 @@
       "spAttack": 50,
       "spDefense": 50,
       "speed": 90
-    }
+    },
+    "regulation": "M-A"
   },
   {
-    "name": "Pikachu-Starter",
-    "slug": "pikachustarter",
+    "name": "Pincurchin",
+    "slug": "pincurchin",
     "types": [
       "Electric"
     ],
     "baseStats": {
-      "hp": 45,
-      "attack": 80,
-      "defense": 50,
-      "spAttack": 75,
-      "spDefense": 60,
-      "speed": 120
-    }
+      "hp": 48,
+      "attack": 101,
+      "defense": 95,
+      "spAttack": 91,
+      "spDefense": 85,
+      "speed": 15
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Pinsir",
@@ -2960,6 +3690,7 @@
       "spDefense": 70,
       "speed": 85
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Pinsir-Mega",
@@ -2971,7 +3702,8 @@
           "spAttack": 65,
           "spDefense": 90,
           "speed": 105
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -2988,7 +3720,8 @@
       "spAttack": 90,
       "spDefense": 100,
       "speed": 70
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Polteageist",
@@ -3003,7 +3736,8 @@
       "spAttack": 134,
       "spDefense": 114,
       "speed": 70
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Primarina",
@@ -3019,7 +3753,40 @@
       "spAttack": 126,
       "spDefense": 116,
       "speed": 60
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Pyroar",
+    "slug": "pyroar",
+    "types": [
+      "Fire",
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 86,
+      "attack": 68,
+      "defense": 72,
+      "spAttack": 109,
+      "spDefense": 66,
+      "speed": 106
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Pyroar-Mega",
+        "slug": "pyroarmega",
+        "baseStats": {
+          "hp": 86,
+          "attack": 88,
+          "defense": 92,
+          "spAttack": 129,
+          "spDefense": 86,
+          "speed": 126
+        },
+        "regulation": "M-B"
+      }
+    ]
   },
   {
     "name": "Quaquaval",
@@ -3035,7 +3802,25 @@
       "spAttack": 85,
       "spDefense": 75,
       "speed": 85
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Qwilfish",
+    "slug": "qwilfish",
+    "types": [
+      "Water",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 85,
+      "spAttack": 55,
+      "spDefense": 55,
+      "speed": 85
+    },
+    "regulation": "M-B"
   },
   {
     "name": "Raichu",
@@ -3051,6 +3836,7 @@
       "spDefense": 80,
       "speed": 110
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Raichu-Mega-X",
@@ -3062,7 +3848,8 @@
           "spAttack": 90,
           "spDefense": 95,
           "speed": 110
-        }
+        },
+        "regulation": "M-B"
       },
       {
         "name": "Raichu-Mega-Y",
@@ -3074,7 +3861,8 @@
           "spAttack": 160,
           "spDefense": 80,
           "speed": 130
-        }
+        },
+        "regulation": "M-B"
       }
     ]
   },
@@ -3092,7 +3880,8 @@
       "spAttack": 95,
       "spDefense": 85,
       "speed": 110
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Rampardos",
@@ -3107,7 +3896,8 @@
       "spAttack": 65,
       "spDefense": 50,
       "speed": 58
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Reuniclus",
@@ -3122,7 +3912,8 @@
       "spAttack": 125,
       "spDefense": 85,
       "speed": 30
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Rhyperior",
@@ -3138,7 +3929,24 @@
       "spAttack": 55,
       "spDefense": 55,
       "speed": 40
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Rillaboom",
+    "slug": "rillaboom",
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "attack": 125,
+      "defense": 90,
+      "spAttack": 60,
+      "spDefense": 70,
+      "speed": 85
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Roserade",
@@ -3154,7 +3962,8 @@
       "spAttack": 125,
       "spDefense": 105,
       "speed": 90
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Rotom",
@@ -3170,7 +3979,8 @@
       "spAttack": 95,
       "spDefense": 77,
       "speed": 91
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Rotom-Fan",
@@ -3186,7 +3996,8 @@
       "spAttack": 105,
       "spDefense": 107,
       "speed": 86
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Rotom-Frost",
@@ -3202,7 +4013,8 @@
       "spAttack": 105,
       "spDefense": 107,
       "speed": 86
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Rotom-Heat",
@@ -3218,7 +4030,8 @@
       "spAttack": 105,
       "spDefense": 107,
       "speed": 86
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Rotom-Mow",
@@ -3234,7 +4047,8 @@
       "spAttack": 105,
       "spDefense": 107,
       "speed": 86
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Rotom-Wash",
@@ -3250,7 +4064,8 @@
       "spAttack": 105,
       "spDefense": 107,
       "speed": 86
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Runerigus",
@@ -3266,7 +4081,8 @@
       "spAttack": 50,
       "spDefense": 105,
       "speed": 30
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Sableye",
@@ -3283,6 +4099,7 @@
       "spDefense": 65,
       "speed": 50
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Sableye-Mega",
@@ -3294,7 +4111,40 @@
           "spAttack": 85,
           "spDefense": 115,
           "speed": 20
-        }
+        },
+        "regulation": "M-A"
+      }
+    ]
+  },
+  {
+    "name": "Salamence",
+    "slug": "salamence",
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "attack": 135,
+      "defense": 80,
+      "spAttack": 110,
+      "spDefense": 80,
+      "speed": 100
+    },
+    "regulation": "M-C",
+    "megaForms": [
+      {
+        "name": "Salamence-Mega",
+        "slug": "salamencemega",
+        "baseStats": {
+          "hp": 95,
+          "attack": 145,
+          "defense": 130,
+          "spAttack": 120,
+          "spDefense": 90,
+          "speed": 120
+        },
+        "regulation": "M-C"
       }
     ]
   },
@@ -3312,7 +4162,8 @@
       "spAttack": 111,
       "spDefense": 60,
       "speed": 117
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Samurott",
@@ -3327,7 +4178,8 @@
       "spAttack": 108,
       "spDefense": 70,
       "speed": 70
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Samurott-Hisui",
@@ -3343,7 +4195,8 @@
       "spAttack": 100,
       "spDefense": 65,
       "speed": 85
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Sandaconda",
@@ -3358,7 +4211,39 @@
       "spAttack": 65,
       "spDefense": 70,
       "speed": 71
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Sceptile",
+    "slug": "sceptile",
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 65,
+      "spAttack": 105,
+      "spDefense": 85,
+      "speed": 120
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Sceptile-Mega",
+        "slug": "sceptilemega",
+        "baseStats": {
+          "hp": 70,
+          "attack": 110,
+          "defense": 75,
+          "spAttack": 145,
+          "spDefense": 85,
+          "speed": 145
+        },
+        "regulation": "M-B"
+      }
+    ]
   },
   {
     "name": "Scizor",
@@ -3375,6 +4260,7 @@
       "spDefense": 80,
       "speed": 65
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Scizor-Mega",
@@ -3386,7 +4272,40 @@
           "spAttack": 65,
           "spDefense": 100,
           "speed": 75
-        }
+        },
+        "regulation": "M-A"
+      }
+    ]
+  },
+  {
+    "name": "Scolipede",
+    "slug": "scolipede",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 100,
+      "defense": 89,
+      "spAttack": 55,
+      "spDefense": 69,
+      "speed": 112
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Scolipede-Mega",
+        "slug": "scolipedemega",
+        "baseStats": {
+          "hp": 60,
+          "attack": 140,
+          "defense": 149,
+          "spAttack": 75,
+          "spDefense": 99,
+          "speed": 62
+        },
+        "regulation": "M-B"
       }
     ]
   },
@@ -3405,6 +4324,7 @@
       "spDefense": 65,
       "speed": 75
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Scovillain-Mega",
@@ -3416,7 +4336,40 @@
           "spAttack": 138,
           "spDefense": 85,
           "speed": 75
-        }
+        },
+        "regulation": "M-A"
+      }
+    ]
+  },
+  {
+    "name": "Scrafty",
+    "slug": "scrafty",
+    "types": [
+      "Dark",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 115,
+      "spAttack": 45,
+      "spDefense": 115,
+      "speed": 58
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Scrafty-Mega",
+        "slug": "scraftymega",
+        "baseStats": {
+          "hp": 65,
+          "attack": 130,
+          "defense": 135,
+          "spAttack": 55,
+          "spDefense": 135,
+          "speed": 68
+        },
+        "regulation": "M-B"
       }
     ]
   },
@@ -3433,7 +4386,8 @@
       "spAttack": 75,
       "spDefense": 95,
       "speed": 113
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Sharpedo",
@@ -3450,6 +4404,7 @@
       "spDefense": 40,
       "speed": 95
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Sharpedo-Mega",
@@ -3461,7 +4416,8 @@
           "spAttack": 110,
           "spDefense": 65,
           "speed": 105
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -3478,7 +4434,8 @@
       "spAttack": 98,
       "spDefense": 63,
       "speed": 101
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Simisage",
@@ -3493,7 +4450,8 @@
       "spAttack": 98,
       "spDefense": 63,
       "speed": 101
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Simisear",
@@ -3508,7 +4466,8 @@
       "spAttack": 98,
       "spDefense": 63,
       "speed": 101
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Sinistcha",
@@ -3524,7 +4483,24 @@
       "spAttack": 121,
       "spDefense": 80,
       "speed": 70
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Sirfetch’d",
+    "slug": "sirfetchd",
+    "types": [
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 62,
+      "attack": 135,
+      "defense": 95,
+      "spAttack": 68,
+      "spDefense": 82,
+      "speed": 65
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Skarmory",
@@ -3541,6 +4517,7 @@
       "spDefense": 70,
       "speed": 70
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Skarmory-Mega",
@@ -3552,7 +4529,8 @@
           "spAttack": 40,
           "spDefense": 100,
           "speed": 110
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -3570,7 +4548,8 @@
       "spAttack": 110,
       "spDefense": 75,
       "speed": 66
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Slowbro",
@@ -3587,6 +4566,7 @@
       "spDefense": 80,
       "speed": 30
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Slowbro-Mega",
@@ -3598,7 +4578,8 @@
           "spAttack": 130,
           "spDefense": 80,
           "speed": 30
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -3616,7 +4597,8 @@
       "spAttack": 100,
       "spDefense": 70,
       "speed": 30
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Slowking",
@@ -3632,7 +4614,8 @@
       "spAttack": 100,
       "spDefense": 110,
       "speed": 30
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Slowking-Galar",
@@ -3648,7 +4631,8 @@
       "spAttack": 110,
       "spDefense": 110,
       "speed": 30
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Slurpuff",
@@ -3663,7 +4647,8 @@
       "spAttack": 85,
       "spDefense": 75,
       "speed": 72
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Sneasler",
@@ -3679,7 +4664,8 @@
       "spAttack": 40,
       "spDefense": 80,
       "speed": 120
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Snorlax",
@@ -3694,7 +4680,8 @@
       "spAttack": 65,
       "spDefense": 110,
       "speed": 30
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Spiritomb",
@@ -3710,7 +4697,57 @@
       "spAttack": 92,
       "spDefense": 108,
       "speed": 35
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Squawkabilly",
+    "slug": "squawkabilly",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 82,
+      "attack": 96,
+      "defense": 51,
+      "spAttack": 45,
+      "spDefense": 51,
+      "speed": 92
+    },
+    "regulation": "M-C"
+  },
+  {
+    "name": "Staraptor",
+    "slug": "staraptor",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "attack": 120,
+      "defense": 70,
+      "spAttack": 50,
+      "spDefense": 60,
+      "speed": 100
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Staraptor-Mega",
+        "slug": "staraptormega",
+        "baseStats": {
+          "hp": 85,
+          "attack": 140,
+          "defense": 100,
+          "spAttack": 60,
+          "spDefense": 90,
+          "speed": 110
+        },
+        "regulation": "M-B"
+      }
+    ]
   },
   {
     "name": "Starmie",
@@ -3727,6 +4764,7 @@
       "spDefense": 85,
       "speed": 115
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Starmie-Mega",
@@ -3738,7 +4776,8 @@
           "spAttack": 130,
           "spDefense": 105,
           "speed": 120
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -3757,6 +4796,7 @@
       "spDefense": 65,
       "speed": 30
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Steelix-Mega",
@@ -3768,7 +4808,8 @@
           "spAttack": 55,
           "spDefense": 95,
           "speed": 30
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -3786,7 +4827,8 @@
       "spAttack": 81,
       "spDefense": 99,
       "speed": 32
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Stunfisk-Galar",
@@ -3802,7 +4844,56 @@
       "spAttack": 66,
       "spDefense": 84,
       "speed": 32
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Swalot",
+    "slug": "swalot",
+    "types": [
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "attack": 73,
+      "defense": 83,
+      "spAttack": 73,
+      "spDefense": 83,
+      "speed": 55
+    },
+    "regulation": "M-C"
+  },
+  {
+    "name": "Swampert",
+    "slug": "swampert",
+    "types": [
+      "Water",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "attack": 110,
+      "defense": 90,
+      "spAttack": 85,
+      "spDefense": 90,
+      "speed": 60
+    },
+    "regulation": "M-B",
+    "megaForms": [
+      {
+        "name": "Swampert-Mega",
+        "slug": "swampertmega",
+        "baseStats": {
+          "hp": 100,
+          "attack": 150,
+          "defense": 110,
+          "spAttack": 95,
+          "spDefense": 110,
+          "speed": 70
+        },
+        "regulation": "M-B"
+      }
+    ]
   },
   {
     "name": "Sylveon",
@@ -3817,7 +4908,8 @@
       "spAttack": 110,
       "spDefense": 130,
       "speed": 60
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Talonflame",
@@ -3833,7 +4925,8 @@
       "spAttack": 74,
       "spDefense": 69,
       "speed": 126
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Tauros",
@@ -3848,7 +4941,8 @@
       "spAttack": 40,
       "spDefense": 70,
       "speed": 110
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Tauros-Paldea-Aqua",
@@ -3864,7 +4958,8 @@
       "spAttack": 30,
       "spDefense": 70,
       "speed": 100
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Tauros-Paldea-Blaze",
@@ -3880,7 +4975,8 @@
       "spAttack": 30,
       "spDefense": 70,
       "speed": 100
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Tauros-Paldea-Combat",
@@ -3895,7 +4991,24 @@
       "spAttack": 30,
       "spDefense": 70,
       "speed": 100
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Thievul",
+    "slug": "thievul",
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "attack": 58,
+      "defense": 58,
+      "spAttack": 87,
+      "spDefense": 92,
+      "speed": 90
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Tinkaton",
@@ -3911,7 +5024,8 @@
       "spAttack": 70,
       "spDefense": 105,
       "speed": 94
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Torkoal",
@@ -3926,7 +5040,8 @@
       "spAttack": 85,
       "spDefense": 70,
       "speed": 20
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Torterra",
@@ -3942,7 +5057,8 @@
       "spAttack": 75,
       "spDefense": 85,
       "speed": 56
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Toucannon",
@@ -3958,7 +5074,8 @@
       "spAttack": 75,
       "spDefense": 75,
       "speed": 60
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Toxapex",
@@ -3974,7 +5091,8 @@
       "spAttack": 53,
       "spDefense": 142,
       "speed": 35
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Toxicroak",
@@ -3990,7 +5108,42 @@
       "spAttack": 86,
       "spDefense": 65,
       "speed": 85
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Toxtricity",
+    "slug": "toxtricity",
+    "types": [
+      "Electric",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 70,
+      "spAttack": 114,
+      "spDefense": 70,
+      "speed": 75
+    },
+    "regulation": "M-C"
+  },
+  {
+    "name": "Toxtricity-Low-Key",
+    "slug": "toxtricitylowkey",
+    "types": [
+      "Electric",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 70,
+      "spAttack": 114,
+      "spDefense": 70,
+      "speed": 75
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Trevenant",
@@ -4006,7 +5159,8 @@
       "spAttack": 65,
       "spDefense": 82,
       "speed": 56
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Tsareena",
@@ -4021,7 +5175,8 @@
       "spAttack": 50,
       "spDefense": 98,
       "speed": 72
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Typhlosion",
@@ -4036,7 +5191,8 @@
       "spAttack": 109,
       "spDefense": 85,
       "speed": 100
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Typhlosion-Hisui",
@@ -4052,7 +5208,8 @@
       "spAttack": 119,
       "spDefense": 85,
       "speed": 95
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Tyranitar",
@@ -4069,6 +5226,7 @@
       "spDefense": 100,
       "speed": 61
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Tyranitar-Mega",
@@ -4080,7 +5238,8 @@
           "spAttack": 95,
           "spDefense": 120,
           "speed": 71
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -4098,7 +5257,8 @@
       "spAttack": 69,
       "spDefense": 59,
       "speed": 71
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Umbreon",
@@ -4113,7 +5273,8 @@
       "spAttack": 60,
       "spDefense": 130,
       "speed": 65
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Vanilluxe",
@@ -4128,7 +5289,8 @@
       "spAttack": 110,
       "spDefense": 95,
       "speed": 79
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Vaporeon",
@@ -4143,7 +5305,8 @@
       "spAttack": 110,
       "spDefense": 95,
       "speed": 65
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Venusaur",
@@ -4160,6 +5323,7 @@
       "spDefense": 100,
       "speed": 80
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Venusaur-Mega",
@@ -4171,7 +5335,8 @@
           "spAttack": 122,
           "spDefense": 120,
           "speed": 80
-        }
+        },
+        "regulation": "M-A"
       }
     ]
   },
@@ -4190,6 +5355,7 @@
       "spDefense": 70,
       "speed": 70
     },
+    "regulation": "M-A",
     "megaForms": [
       {
         "name": "Victreebel-Mega",
@@ -4201,9 +5367,27 @@
           "spAttack": 135,
           "spDefense": 95,
           "speed": 70
-        }
+        },
+        "regulation": "M-A"
       }
     ]
+  },
+  {
+    "name": "Vileplume",
+    "slug": "vileplume",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 85,
+      "spAttack": 110,
+      "spDefense": 90,
+      "speed": 50
+    },
+    "regulation": "M-B"
   },
   {
     "name": "Vivillon",
@@ -4219,7 +5403,8 @@
       "spAttack": 90,
       "spDefense": 50,
       "speed": 89
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Volcarona",
@@ -4235,7 +5420,8 @@
       "spAttack": 135,
       "spDefense": 105,
       "speed": 100
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Watchog",
@@ -4250,7 +5436,8 @@
       "spAttack": 60,
       "spDefense": 69,
       "speed": 77
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Weavile",
@@ -4266,7 +5453,8 @@
       "spAttack": 45,
       "spDefense": 85,
       "speed": 125
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Whimsicott",
@@ -4282,7 +5470,25 @@
       "spAttack": 77,
       "spDefense": 75,
       "speed": 116
-    }
+    },
+    "regulation": "M-A"
+  },
+  {
+    "name": "Wigglytuff",
+    "slug": "wigglytuff",
+    "types": [
+      "Normal",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 140,
+      "attack": 70,
+      "defense": 45,
+      "spAttack": 85,
+      "spDefense": 50,
+      "speed": 45
+    },
+    "regulation": "M-C"
   },
   {
     "name": "Wyrdeer",
@@ -4298,7 +5504,8 @@
       "spAttack": 105,
       "spDefense": 75,
       "speed": 65
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Zoroark",
@@ -4313,7 +5520,8 @@
       "spAttack": 120,
       "spDefense": 60,
       "speed": 105
-    }
+    },
+    "regulation": "M-A"
   },
   {
     "name": "Zoroark-Hisui",
@@ -4329,6 +5537,7 @@
       "spAttack": 125,
       "spDefense": 60,
       "speed": 110
-    }
+    },
+    "regulation": "M-A"
   }
 ]

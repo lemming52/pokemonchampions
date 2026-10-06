@@ -1,7 +1,7 @@
 import { useRef, useEffect, useState } from 'react';
 import type { MyPokemon, OpponentPokemon, SpeedRange } from '../lib/types';
 import { OPP_COLORS, MINE_COLOR } from '../lib/colors';
-import { calcMySpeed } from '../lib/speedCalc';
+import { calcMySpeed, megaModifiers } from '../lib/speedCalc';
 
 interface Props {
   myTeam: MyPokemon[];
@@ -161,7 +161,7 @@ export function SpeedChart({ myTeam, opponentTeam }: Props) {
     ...myTeam.filter(p => p.enabled).map(p => p.speed),
     // mega dotted lines for my team
     ...myTeam.filter(p => p.enabled && p.megaEnabled).flatMap(p =>
-      p.megaForms.map(m => calcMySpeed(m.baseStats.speed, p.statPoints, p.alignment, p.modifiers))
+      p.megaForms.map(m => calcMySpeed(m.baseStats.speed, p.statPoints, p.alignment, megaModifiers(p.modifiers)))
     ),
     ...cols.flatMap(c => [c.range.minMinus, c.range.maxPlus]),
   ];
@@ -252,7 +252,7 @@ export function SpeedChart({ myTeam, opponentTeam }: Props) {
 
               {/* Mega dotted lines */}
               {p.megaEnabled && p.megaForms.map(m => {
-                const ms = calcMySpeed(m.baseStats.speed, p.statPoints, p.alignment, p.modifiers);
+                const ms = calcMySpeed(m.baseStats.speed, p.statPoints, p.alignment, megaModifiers(p.modifiers));
                 const my = toY(ms);
                 return (
                   <g key={m.slug}>

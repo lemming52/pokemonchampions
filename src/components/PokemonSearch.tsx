@@ -1,25 +1,28 @@
 import { useState, useRef, useEffect } from 'react';
-import pokemonData from '../data/regulationMA.json';
 import type { PokemonData } from '../lib/types';
 
-const POKEMON = pokemonData as PokemonData[];
-
 interface Props {
+  pokemon: PokemonData[];
   onSelect: (pokemon: PokemonData) => void;
   placeholder?: string;
 }
 
-export function PokemonSearch({ onSelect, placeholder = 'Search Pokemon…' }: Props) {
+export function PokemonSearch({ pokemon, onSelect, placeholder = 'Search Pokemon…' }: Props) {
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
   const [highlighted, setHighlighted] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
 
+  // Empty query shows the whole pool so it can be browsed by scrolling
   const results = query.length >= 1
-    ? POKEMON.filter(p => p.name.toLowerCase().includes(query.toLowerCase())).slice(0, 8)
-    : [];
+    ? pokemon.filter(p => p.name.toLowerCase().includes(query.toLowerCase()))
+    : pokemon;
 
-  useEffect(() => { setHighlighted(0); }, [query]);
+  // Keep the keyboard-highlighted row visible while arrowing through the list
+  useEffect(() => {
+    listRef.current?.children[highlighted]?.scrollIntoView({ block: 'nearest' });
+  }, [highlighted, open]);
 
   useEffect(() => {
     function onDown(e: MouseEvent) {
@@ -32,10 +35,12 @@ export function PokemonSearch({ onSelect, placeholder = 'Search Pokemon…' }: P
   function select(p: PokemonData) {
     onSelect(p);
     setQuery('');
+    setHighlighted(0);
     setOpen(false);
   }
 
   function handleKey(e: React.KeyboardEvent) {
+    if (!open && e.key === 'ArrowDown') { e.preventDefault(); setOpen(true); return; }
     if (!open || results.length === 0) return;
     if (e.key === 'ArrowDown') { e.preventDefault(); setHighlighted(h => Math.min(h + 1, results.length - 1)); }
     if (e.key === 'ArrowUp')   { e.preventDefault(); setHighlighted(h => Math.max(h - 1, 0)); }
@@ -48,8 +53,9 @@ export function PokemonSearch({ onSelect, placeholder = 'Search Pokemon…' }: P
       <input
         type="text"
         value={query}
-        onChange={e => { setQuery(e.target.value); setOpen(true); }}
+        onChange={e => { setQuery(e.target.value); setHighlighted(0); setOpen(true); }}
         onFocus={() => setOpen(true)}
+        onClick={() => setOpen(true)}
         onKeyDown={handleKey}
         placeholder={placeholder}
         className="w-full rounded-lg px-3 py-2 text-sm outline-none"
@@ -61,6 +67,7 @@ export function PokemonSearch({ onSelect, placeholder = 'Search Pokemon…' }: P
       />
       {open && results.length > 0 && (
         <ul
+          ref={listRef}
           className="absolute z-50 top-full mt-1 w-full rounded-lg shadow-lg overflow-hidden"
           style={{
             background: 'white',
